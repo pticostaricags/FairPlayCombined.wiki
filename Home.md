@@ -17,3 +17,11 @@ So far these are some of the things you will learn from this repository
 * Basics of C# Source Generators
   * Using Incremental Generators to automatically create CRUD Actions
 * Basics of Automated Testing
+* Basics of Blazor
+  * Interactive Rendering
+* Basics of Dependency Injection
+
+### Support Me
+Developing software takes a lot of time and effort(researching, testing, trial and error, programming, etc.), you can help me help yourself and lots of other developers learning by becoming a Sponsor here: https://github.com/sponsors/efonsecab
+
+You can also help by sharing this wiki with other people and encouraging to become sponsors too.
