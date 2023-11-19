@@ -12,3 +12,8 @@ So far these are some of the things you will learn from this repository
   * Using Interceptors
   * Using IDbContextFactory
 * Basics of Background Jobs
+* Basics of Generic Arguments
+  * Using Attributes receiving Generic Arguments
+* Basics of C# Source Generators
+  * Using Incremental Generators to automatically create CRUD Actions
+* Basics of Automated Testing
