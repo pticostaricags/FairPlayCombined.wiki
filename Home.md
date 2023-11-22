@@ -17,9 +17,13 @@ So far these are some of the things you will learn from this repository
 * Basics of C# Source Generators
   * Using Incremental Generators to automatically create CRUD Actions
 * Basics of Automated Testing
+* Test Data Generation using Faker, and Random.GetItems
 * Basics of Blazor
   * Interactive Rendering
+  * Usage of QuickGrid with server-side pagination and server-side sorting
 * Basics of Dependency Injection
+* Enforcing High Quality Code using Sonar Analyzer
+* Content Moderation through Azure Open AI
 
 ### Support Me
 Developing software takes a lot of time and effort(researching, testing, trial and error, programming, etc.), you can help me help yourself and lots of other developers learning by becoming a Sponsor here: https://github.com/sponsors/efonsecab
