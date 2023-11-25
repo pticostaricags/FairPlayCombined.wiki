@@ -24,6 +24,12 @@ So far these are some of the things you will learn from this repository
 * Basics of Dependency Injection
 * Enforcing High Quality Code using Sonar Analyzer
 * Content Moderation through Azure Open AI
+* Basics of .NET Identity Endpoints
+  * Exposing authorized endpoints for client apps
+* Basics of Kiota: https://learn.microsoft.com/en-us/openapi/kiota/overview
+* Basics of MAUI Hybrid
+  * Basics of consuming APIs through Kiota
+  * Basics of client apps authorization
 
 ### Support Me
 Developing software takes a lot of time and effort(researching, testing, trial and error, programming, etc.), you can help me help yourself and lots of other developers learning by becoming a Sponsor here: https://github.com/sponsors/efonsecab
