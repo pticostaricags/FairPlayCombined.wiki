@@ -17,3 +17,24 @@ Steps will go here
 
 ### Uploading your video
 Steps will go here
+
+### Crating your video thumbnails
+Steps will go here
+
+### Creating your video infographics
+Steps will go here
+
+### Creating Passive Income Ideas
+Steps will go here
+
+### Creating Daily Posts for Social Media
+Steps will go here
+
+### Creating LinkedIn Articles
+Steps will go here
+
+### See who watched your videos
+Steps will go here
+
+### Contact your viewers
+Steps will go here
