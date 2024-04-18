@@ -7,7 +7,11 @@ FairPlayTube is the platform that allows you to run your business according to y
 ## User Manual
 
 ### Planning your video
-Steps will go here
+This feature allows you to create the plan and script for your videos, along with creating your video's thumbnail.
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/a505b171-8697-4751-85d3-9f1fb2cd54e4)
+
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/d9e0409a-8295-4ce8-8121-66f1cb43c7fb)
+
 
 ### Uploading your video
 Steps will go here
