@@ -5,3 +5,13 @@ To setup the solution do the following:
 * Setup User Secrets for project "FairPlayCombinedSln.AppHost".
   * You will need to set the values for the following secret keys:
     * GoogleAuthClientId
+    * GoogleAuthProjectId
+    * GoogleAuthUri
+    * GoogleAuthTokenUri
+    * GoogleAuthProviderCertUri
+    * GoogleAuthClientSecret
+    * GoogleAuthRedirectUri
+    * FairPlayCombinedDb
+    * AddFairPlayDating
+    * AddFairPlayDatingTestDataGenerator
+    * AddFairPlayTube
