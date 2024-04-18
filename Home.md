@@ -1,4 +1,6 @@
 ##  Welcome to the FairPlayCombined wiki!
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/52eede7d-c4d3-4cfb-bab4-4dec9efda41c)
+
 Hello!, thank you for visiting the repository.
 This repo is an educational demo project, the objective being exploring the capabilities of .NET Aspire,
 along with many of the cool features in the latest versions of .NET (as of November 2023 it being .NET 8).
