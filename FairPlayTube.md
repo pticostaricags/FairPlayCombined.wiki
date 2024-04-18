@@ -6,12 +6,6 @@ FairPlayTube is the platform that allows you to run your business according to y
 
 ## User Manual
 
-### Creating Your Account
-Steps will go here
-
-### Login into your account
-Steps will go here
-
 ### Planning your video
 Steps will go here
 
