@@ -14,7 +14,9 @@ This feature allows you to create the plan and script for your videos, along wit
 
 
 ### Uploading your video
-Steps will go here
+This feature allows you to upload your video into FairPlayTube.
+You need to have the video published in a publicly accessible url.
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/887f1238-810c-4c46-9d57-a4e5578745fd)
 
 ### Crating your video thumbnails
 Steps will go here
