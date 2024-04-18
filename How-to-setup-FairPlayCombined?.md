@@ -15,3 +15,11 @@ To setup the solution do the following:
     * AddFairPlayDating
     * AddFairPlayDatingTestDataGenerator
     * AddFairPlayTube
+    * AddFairPlayShop
+    * AddCitiesImporter
+    * AddFairPlatAdminPortal
+    * AddFairPlaySocial
+    * AddFairPlaySocialTestDataGenerator
+    * AddLocalizationGenerator
+    * AddFairPlayBudget
+    * HumansPhotosDirectory
