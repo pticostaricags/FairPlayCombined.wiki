@@ -11,15 +11,26 @@ To setup the solution do the following:
     * GoogleAuthProviderCertUri
     * GoogleAuthClientSecret
     * GoogleAuthRedirectUri
-    * FairPlayCombinedDb
-    * AddFairPlayDating
-    * AddFairPlayDatingTestDataGenerator
-    * AddFairPlayTube
-    * AddFairPlayShop
-    * AddCitiesImporter
-    * AddFairPlatAdminPortal
-    * AddFairPlaySocial
-    * AddFairPlaySocialTestDataGenerator
-    * AddLocalizationGenerator
-    * AddFairPlayBudget
+    * FairPlayCombinedDb: 
+      * Database connectionstring.
+    * AddFairPlayDating: 
+      * true/false. Indicates if the AppHost should start the respective project.
+    * AddFairPlayDatingTestDataGenerator: 
+      * true/false. Indicates if the AppHost should start the respective project.
+    * AddFairPlayTube: 
+      * true/false. Indicates if the AppHost should start the respective project.
+    * AddFairPlayShop: 
+      * true/false. Indicates if the AppHost should start the respective project.
+    * AddCitiesImporter: 
+      * true/false. Indicates if the AppHost should start the respective project.
+    * AddFairPlatAdminPortal: 
+      * true/false. Indicates if the AppHost should start the respective project.
+    * AddFairPlaySocial: 
+      * true/false. Indicates if the AppHost should start the respective project.
+    * AddFairPlaySocialTestDataGenerator: 
+      * true/false. Indicates if the AppHost should start the respective project.
+    * AddLocalizationGenerator: 
+      * true/false. Indicates if the AppHost should start the respective project.
+    * AddFairPlayBudget: 
+      * true/false. Indicates if the AppHost should start the respective project.
     * HumansPhotosDirectory
