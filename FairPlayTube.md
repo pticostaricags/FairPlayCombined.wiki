@@ -7,18 +7,28 @@ FairPlayTube is the platform that allows you to run your business according to y
 ## User Manual
 
 ### Planning your video
+
 This feature allows you to create the plan and script for your videos, along with creating your video's thumbnail.
+
 ![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/a505b171-8697-4751-85d3-9f1fb2cd54e4)
 
 ![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/d9e0409a-8295-4ce8-8121-66f1cb43c7fb)
 
 
 ### Uploading your video
+
 This feature allows you to upload your video into FairPlayTube.
 You need to have the video published in a publicly accessible url.
 ![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/887f1238-810c-4c46-9d57-a4e5578745fd)
 
-### Crating your video thumbnails
+### Videos in Home Page
+
+Once your videos have been indexed, they will show up publicly in the Home Page.
+
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/5aedc1e0-e688-4f71-a7c3-85168c236b08)
+
+
+### Creating your video thumbnails
 Steps will go here
 
 ### Creating your video infographics
