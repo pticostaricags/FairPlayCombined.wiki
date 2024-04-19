@@ -58,7 +58,9 @@ When using the
 
 
 ### Creating Daily Posts for Social Media
-Steps will go here
+When using the ![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/03a72e2a-f0aa-4859-85b8-ace5ab0a59af) button, you will be able to create a basic set of Daily Posts ideas for Social Media.
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/f4a1350d-753e-4a70-a8ef-33014b9ee120)
+
 
 ### Creating LinkedIn Articles
 Steps will go here
