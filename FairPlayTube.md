@@ -35,7 +35,11 @@ Once your videos have been indexed, you will be able to list your own videos and
 
 
 ### Creating your video thumbnails
-Steps will go here
+
+When using the 
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/4dfb4b34-4fea-42ac-9bae-e57dc1255f36) button, you will be able to create a Thumbnail for your video.
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/8d01c3db-aac2-4937-acd9-f7685d8382ef)
+
 
 ### Creating your video infographics
 Steps will go here
