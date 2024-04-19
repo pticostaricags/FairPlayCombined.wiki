@@ -40,9 +40,11 @@ When using the
 ![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/4dfb4b34-4fea-42ac-9bae-e57dc1255f36) button, you will be able to create a Thumbnail for your video.
 ![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/8d01c3db-aac2-4937-acd9-f7685d8382ef)
 
-
 ### Creating your video infographics
-Steps will go here
+When using the
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/c642201a-8d8a-4eec-8f6d-c7dad92f67e2) button, you will be able to create an Infographic for your video.
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/1858d98d-a2dd-4376-ab46-4ecb000a6414)
+
 
 ### Creating Passive Income Ideas
 Steps will go here
