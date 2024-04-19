@@ -47,7 +47,7 @@ When using the
 
 ### Creating Digital Marketing Strategy
 When using the 
-![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/2b20f693-9c98-41cf-a784-3667517eeaaa) buttin, you will be able to create a very basic Digital Marketing Strategy for your video.
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/2b20f693-9c98-41cf-a784-3667517eeaaa) button, you will be able to create a very basic Digital Marketing Strategy for your video.
 ![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/ef1a7ba8-5f38-4727-9ad8-c132aab2309c)
 
 
