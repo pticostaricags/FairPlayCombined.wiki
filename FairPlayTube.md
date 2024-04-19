@@ -52,7 +52,10 @@ When using the
 
 
 ### Creating Passive Income Ideas
-Steps will go here
+When using the 
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/a8f14687-2fd6-4dbf-97d3-2b5f7064345b) button, you will be able to create a very basic plan for Passive Income.
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/e124840f-1f3a-491a-869c-ed2b6e1b7372)
+
 
 ### Creating Daily Posts for Social Media
 Steps will go here
