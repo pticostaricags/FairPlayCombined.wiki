@@ -27,6 +27,12 @@ Once your videos have been indexed, they will show up publicly in the Home Page.
 
 ![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/5aedc1e0-e688-4f71-a7c3-85168c236b08)
 
+### Listing your videos
+
+Once your videos have been indexed, you will be able to list your own videos and perform actions certain actions using the action icons in the list.
+
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/80e9dc4b-ba73-4031-8ff8-56f5403efefa)
+
 
 ### Creating your video thumbnails
 Steps will go here
