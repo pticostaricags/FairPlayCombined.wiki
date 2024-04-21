@@ -4,7 +4,7 @@ FairPlayCombined has been implemented using .NET Aspire.
 * Install latest version of Visual Studio Preview, including the .NET Aspire SDK feature from the Individual Components tab.
 * Install the .NET SDK version that matches the one in the global.json file.
 * Open a Command Prompt in Administrator mode, navigate to the path of the AppHost and run the following commands
-  * dotnet nuget add source --name dotnet8 https://pkgs.dev.azure.com/dnceng/public/_packaging/dotnet9/nuget/v3/index.json
+  * dotnet nuget add source --name dotnet9 https://pkgs.dev.azure.com/dnceng/public/_packaging/dotnet9/nuget/v3/index.json
   * dotnet workload update --source https://pkgs.dev.azure.com/dnceng/public/_packaging/dotnet9/nuget/v3/index.json --skip-sign-check
   * dotnet workload restore --skip-sign-check
 * Create and configure Desktop Application in Google Cloud Console and download the "OAuth 2.0 Client ID" file. You will need the values later for the configuration secrets prefixed with "GoogleAuth".
