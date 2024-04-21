@@ -1,6 +1,10 @@
 FairPlayCombined has been implemented using .NET Aspire.
 
-To setup the solution do the following:
+## Pre-Requisites
+* Install latest version of Visual Studio Preview.
+* Install the .NET SDK version that matches the one in the global.json file.
+
+## Setup Visual Studio Solution
 * Set the startup project to be "FairPlayCombinedSln.AppHost".
 * Setup User Secrets for project "FairPlayCombinedSln.AppHost".
   * You will need to set the values for the following secret keys:
