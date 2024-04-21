@@ -8,6 +8,7 @@ FairPlayCombined has been implemented using .NET Aspire.
   * dotnet workload update --source https://pkgs.dev.azure.com/dnceng/public/_packaging/dotnet9/nuget/v3/index.json --skip-sign-check
   * dotnet workload restore --skip-sign-check
 * Create and configure Desktop Application in Google Cloud Console and download the "OAuth 2.0 Client ID" file. You will need the values later for the configuration secrets prefixed with "GoogleAuth".
+* Install the latest version of SQL Server and create a new database. Publish the database from the "FairPlayCombinedDb" project.
 
 
 ## Setup Visual Studio Solution
