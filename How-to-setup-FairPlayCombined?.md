@@ -9,7 +9,7 @@ FairPlayCombined has been implemented using .NET Aspire.
   * dotnet workload restore --skip-sign-check
 * Create and configure Desktop Application in Google Cloud Console and download the "OAuth 2.0 Client ID" file. You will need the values later for the configuration secrets prefixed with "GoogleAuth".
 * Install the latest version of SQL Server and create a new database. Publish the database from the "FairPlayCombinedDb" project.
-* Download the "Generated humans" database: https://generated.photos/humans
+* Download the "Generated humans" database: https://generated.photos/humans. Extract it a folder of your choice.
 
 ## Setup Visual Studio Solution
 * Set the startup project to be "FairPlayCombinedSln.AppHost".
