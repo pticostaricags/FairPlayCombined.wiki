@@ -1,8 +1,13 @@
 FairPlayCombined has been implemented using .NET Aspire.
 
 ## Pre-Requisites
-* Install latest version of Visual Studio Preview.
+* Install latest version of Visual Studio Preview, including the .NET Aspire SDK feature from the Individual Components tab.
 * Install the .NET SDK version that matches the one in the global.json file.
+* Open a Command Prompt in Administrator mode, navigate to the path of the AppHost and run the following commands
+  * dotnet nuget add source --name dotnet8 https://pkgs.dev.azure.com/dnceng/public/_packaging/dotnet9/nuget/v3/index.json
+  * dotnet workload update --source https://pkgs.dev.azure.com/dnceng/public/_packaging/dotnet9/nuget/v3/index.json --skip-sign-check
+  * dotnet workload restore --skip-sign-check
+
 
 ## Setup Visual Studio Solution
 * Set the startup project to be "FairPlayCombinedSln.AppHost".
