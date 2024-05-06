@@ -45,3 +45,8 @@ FairPlayCombined has been implemented using .NET Aspire.
     * AddFairPlayBudget: 
       * true/false. Indicates if the AppHost should start the respective project.
     * HumansPhotosDirectory
+
+
+For the first run, only set the admin portal to true, run it, create a new user and login, then navigate to "ConfigurationSecretsManage",
+once there you have to setup the rest of the configuration.
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/7dd3d154-2596-4031-8722-aba14c27968f)
