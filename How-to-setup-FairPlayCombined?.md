@@ -102,3 +102,9 @@ Due to their nature, some of the FairPlay applications functionality can be used
 * Make sure you already have the "HumansPhotosDirectory" correctly setup.
 * Run the AppHost.
 * Navigate to the logs.
+You will eventually see something like this:
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/9b69358a-cddc-43bc-a99d-9f61abdde649)
+
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/e94336e1-57cd-4c27-a558-6dc001abd0f4)
+
+Ignore the GeoData XML errors.
