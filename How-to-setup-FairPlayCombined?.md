@@ -31,6 +31,12 @@ Get your key here:
 
 https://ai.google.dev/gemini-api/docs/api-key
 
+### Azure Content Safety
+
+Azure Content Safety documentation:
+
+https://learn.microsoft.com/en-us/azure/ai-services/content-safety/
+
 ## Pre-Requisites
 * Install latest version of Visual Studio Preview, including the .NET Aspire SDK feature from the Individual Components tab.
 * Install the .NET SDK version that matches the one in the global.json file.
