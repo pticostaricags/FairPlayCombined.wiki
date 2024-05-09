@@ -26,6 +26,11 @@ Azure Video Indexer Documentation:
 
 https://learn.microsoft.com/en-us/azure/azure-video-indexer/
 
+### Google Gemini
+Get your key here: 
+
+https://ai.google.dev/gemini-api/docs/api-key
+
 ## Pre-Requisites
 * Install latest version of Visual Studio Preview, including the .NET Aspire SDK feature from the Individual Components tab.
 * Install the .NET SDK version that matches the one in the global.json file.
