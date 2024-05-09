@@ -5,14 +5,19 @@ The applications in the FairPlay category make use of a variety of external serv
 some of these services require you to create an account in order to use them.
 
 ### Open AI
-Configure your Open AI Key and store in somewhere safe, you will need it later: https://platform.openai.com/account/api-keys
+Configure your Open AI Key and store in somewhere safe, you will need it later: 
+https://platform.openai.com/account/api-keys
 
 ### Azure Open AI
 You will need to have a Microsoft Azure subscription.
-Azure Open AI documentation: https://learn.microsoft.com/en-us/azure/ai-services/openai/
-Apply for Azure Open AI access:
-https://learn.microsoft.com/en-us/azure/ai-services/openai/overview#how-do-i-get-access-to-azure-openai
 
+Azure Open AI documentation: 
+
+https://learn.microsoft.com/en-us/azure/ai-services/openai/
+
+Apply for Azure Open AI access:
+
+https://learn.microsoft.com/en-us/azure/ai-services/openai/overview#how-do-i-get-access-to-azure-openai
 
 ## Pre-Requisites
 * Install latest version of Visual Studio Preview, including the .NET Aspire SDK feature from the Individual Components tab.
