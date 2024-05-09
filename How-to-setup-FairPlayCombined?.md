@@ -93,3 +93,12 @@ once there you have to setup the rest of the configuration.
 ![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/7dd3d154-2596-4031-8722-aba14c27968f)
 
 Once you have configured everything you can stop the app, set true for the flag of the projects you want to run and use the other applications.
+
+## Generating Test Data
+Due to their nature, some of the FairPlay applications functionality can be used only when there are multiple systems, FairPlayCombined has consider that and has integrated some Test Data generators to make your development process easier.
+
+### Generating FairPlayDating Test Data
+* Configure the App Host to have only the flag "AddFairPlayDatingTestDataGenerator" set to true.
+* Make sure you already have the "HumansPhotosDirectory" correctly setup.
+* Run the AppHost.
+* Navigate to the logs.
