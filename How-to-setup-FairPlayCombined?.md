@@ -35,7 +35,17 @@ Azure Content Safety documentation: https://learn.microsoft.com/en-us/azure/ai-s
   * dotnet workload restore --skip-sign-check
 * Create and configure Desktop Application in Google Cloud Console and download the "OAuth 2.0 Client ID" file. You will need the values later for the configuration secrets prefixed with "GoogleAuth".
 * Install the latest version of SQL Server and create a new database. Publish the database from the "FairPlayCombinedDb" project.
-* Download the "Generated humans" database: https://generated.photos/humans. Extract it a folder of your choice.
+* Download the "Generated humans" database: https://generated.photos/humans. Extract it a folder of your choice. Copy the images accordingly into a folder with the structure:
+  - HumansImages
+    - Male
+      - Male Image 1
+      - Male Image 2
+    - Female
+      - Female Image 1
+      - Female Image 2
+
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/f4977c55-3b00-40ef-b408-32f49941cc06)
+
 
 ## Setup Visual Studio Solution
 * Set the startup project to be "FairPlayCombinedSln.AppHost".
