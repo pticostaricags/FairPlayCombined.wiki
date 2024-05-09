@@ -47,6 +47,7 @@ Azure Content Safety documentation: https://learn.microsoft.com/en-us/azure/ai-s
 ![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/f4977c55-3b00-40ef-b408-32f49941cc06)
 
 To make the process easier you can make use of "ML.NET Model Builder", which is integrated in Visual Studio.
+Learn how to use it here: https://dotnet.microsoft.com/en-us/apps/machinelearning-ai/ml-dotnet/model-builder
 
 
 
