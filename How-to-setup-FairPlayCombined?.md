@@ -5,37 +5,26 @@ The applications in the FairPlay category make use of a variety of external serv
 some of these services require you to create an account in order to use them.
 
 ### Open AI
-Configure your Open AI Key and store in somewhere safe, you will need it later: 
-https://platform.openai.com/account/api-keys
+Configure your Open AI Key and store in somewhere safe, you will need it later: https://platform.openai.com/account/api-keys
+
+### Google Gemini
+Get your key here: https://ai.google.dev/gemini-api/docs/api-key
 
 ### Azure Open AI
 You will need to have a Microsoft Azure subscription.
 
-Azure Open AI documentation: 
+Azure Open AI documentation: https://learn.microsoft.com/en-us/azure/ai-services/openai/
 
-https://learn.microsoft.com/en-us/azure/ai-services/openai/
-
-Apply for Azure Open AI access:
-
-https://learn.microsoft.com/en-us/azure/ai-services/openai/overview#how-do-i-get-access-to-azure-openai
+Apply for Azure Open AI access: https://learn.microsoft.com/en-us/azure/ai-services/openai/overview#how-do-i-get-access-to-azure-openai
 
 ### Azure Video Indexer
 This also requires you to have an Azure Subscription.
 
-Azure Video Indexer Documentation:
-
-https://learn.microsoft.com/en-us/azure/azure-video-indexer/
-
-### Google Gemini
-Get your key here: 
-
-https://ai.google.dev/gemini-api/docs/api-key
+Azure Video Indexer Documentation: https://learn.microsoft.com/en-us/azure/azure-video-indexer/
 
 ### Azure Content Safety
 
-Azure Content Safety documentation:
-
-https://learn.microsoft.com/en-us/azure/ai-services/content-safety/
+Azure Content Safety documentation: https://learn.microsoft.com/en-us/azure/ai-services/content-safety/
 
 ## Pre-Requisites
 * Install latest version of Visual Studio Preview, including the .NET Aspire SDK feature from the Individual Components tab.
