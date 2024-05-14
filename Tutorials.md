@@ -1,6 +1,7 @@
 # .NET Aspire
 # SonarCloud
 # C# Source Generators
+# Custom Health Checks
 # Micrsoft Fluent UI for Blazor
 # Azure AI Content Safety
 # Azure Open AI
