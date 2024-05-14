@@ -5,3 +5,4 @@
 # Azure Video Indexer
 # Entity Framework Core
 # Google Gemini
+# DALL·E 3
