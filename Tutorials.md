@@ -1,5 +1,6 @@
 # .NET Aspire
 # SonarCloud
+# Blazor
 # C# Source Generators
 # Custom Health Checks
 # Micrsoft Fluent UI for Blazor
