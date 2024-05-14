@@ -12,3 +12,4 @@
 # DALL·E 3
 # PayPal Integration
 # Globalization and Localization
+# Semantic Kernel
