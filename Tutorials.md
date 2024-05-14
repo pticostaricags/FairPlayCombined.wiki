@@ -9,3 +9,4 @@
 # Entity Framework Core
 # Google Gemini
 # DALL·E 3
+# PayPal Integration
