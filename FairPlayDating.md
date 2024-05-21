@@ -40,5 +40,9 @@ FairPlayDating is your own Open Source Dating platform, making it easier for use
 
 ![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/75750349-13bd-44ee-8341-90ed04e0186e)
 
+* Finally, you can use the Like of Thumbs Up or Thumbs Down buttons to indicate if you like the person or not.
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/4fecb191-70e8-4081-828e-38be773c5e49)
+
+
 
 
