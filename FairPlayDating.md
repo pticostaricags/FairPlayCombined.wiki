@@ -25,5 +25,20 @@ FairPlayDating is your own Open Source Dating platform, making it easier for use
 * Navigate through the users to see them.
 * Use the View Details button to see more information about each user.
 ![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/e0e7547c-37b0-45d4-9504-fb950484f79e)
+* You can use the "Analyze Potential Match" button to get some AI-based insights to check if you could be a good match
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/4db55554-91b7-423f-9b2c-58bf2028304d)
+
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/e1a60835-be0c-4953-b0af-b1ef9bccc7fe)
+
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/fc410a7c-b0be-43fd-ba56-84b8fc24084d)
+
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/eb6a03c4-90d7-44da-8b9a-74455990b9e9)
+
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/e8b7ea36-1efc-4604-ab46-758cc87440a2)
+
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/8df1f751-3296-4f5d-9465-31f84a325e2e)
+
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/75750349-13bd-44ee-8341-90ed04e0186e)
+
 
 
