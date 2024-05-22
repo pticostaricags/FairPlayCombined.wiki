@@ -125,4 +125,4 @@ Your Code
 
 **#endif**
 
-To run the tests, you muse set your solution configuration to "Debug_Enable_Paid_Tests" instead of "Debug"
+To run the tests, you must set the solution configuration to "Debug_Enable_Paid_Tests" instead of "Debug"
