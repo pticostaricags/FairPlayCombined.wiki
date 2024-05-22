@@ -109,3 +109,10 @@ You will eventually see something like this:
 ![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/e94336e1-57cd-4c27-a558-6dc001abd0f4)
 
 Ignore the GeoData XML errors.
+
+### Running Automated Tests
+* In Visual Studio, right click the project "FairPlayCombined.AutomatedTests" and select "Manage User Secrets".
+* Copy and paste the contents from the template file: "AutomatedTestsUserSecretsTemplate.json".
+* Complete the configuration with your own resources.
+* Start Docker Desktop.
+* In Visual Studio Main Menu select: "Test", and then "Run All Tests"., Test Explorer will be opened Tests will be started.
