@@ -116,3 +116,13 @@ Ignore the GeoData XML errors.
 * Complete the configuration with your own resources.
 * Start Docker Desktop.
 * In Visual Studio Main Menu select: "Test", and then "Run All Tests"., Test Explorer will be opened Tests will be started.
+
+**Note:** Tests using paid services will not run by default. Files containing tests using paid services will be inside a if/endif precondition:
+
+**#if Debug_Enable_Paid_Tests**
+
+Your Code
+
+**#endif**
+
+To run the tests, you muse set your solution configuration to "Debug_Enable_Paid_Tests" instead of "Debug"
