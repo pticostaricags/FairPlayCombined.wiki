@@ -27,6 +27,7 @@ Azure Video Indexer Documentation: https://learn.microsoft.com/en-us/azure/azure
 Azure Content Safety documentation: https://learn.microsoft.com/en-us/azure/ai-services/content-safety/
 
 ## Pre-Requisites
+* Install the latest version of Docker Desktop.
 * Install latest version of Visual Studio Preview, including the .NET Aspire SDK feature from the Individual Components tab.
 * Install the .NET SDK version that matches the one in the global.json file.
 * Open a Command Prompt in Administrator mode, navigate to the path of the AppHost and run the following commands
