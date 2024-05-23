@@ -1,0 +1,6 @@
+* [Home](https://github.com/pticostaricags/FairPlayCombined/wiki)
+* [FairPlayCombined Applications](https://github.com/pticostaricags/FairPlayCombined/wiki/FairPlayCombined-Applications)
+* [FairPlayDating](https://github.com/pticostaricags/FairPlayCombined/wiki/FairPlayDating)
+* [FairPlayTube](https://github.com/pticostaricags/FairPlayCombined/wiki/FairPlayTube)
+* [How to setup FairPlayCombined?](https://github.com/pticostaricags/FairPlayCombined/wiki/How-to-setup-FairPlayCombined%3F)
+* [Tutorials](https://github.com/pticostaricags/FairPlayCombined/wiki/Tutorials)
