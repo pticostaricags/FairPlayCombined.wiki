@@ -1,9 +1,6 @@
 # [.NET Aspire](https://github.com/pticostaricags/FairPlayCombined/wiki/.NET-Aspire-Tutorial)
-
 # [SonarCloud](https://github.com/pticostaricags/FairPlayCombined/wiki/SonarCloud-Tutorial)
-
-
-# Blazor
+# [Blazor](https://github.com/pticostaricags/FairPlayCombined/wiki/Blazor-Tutorial)
 # C# Source Generators
 # Custom Health Checks
 # Micrsoft Fluent UI for Blazor
