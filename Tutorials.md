@@ -6,11 +6,11 @@
 # [Micrsoft Fluent UI for Blazor](https://github.com/pticostaricags/FairPlayCombined/wiki/Micrsoft-Fluent-UI-for-Blazor)
 # [Azure AI Content Safety](https://github.com/pticostaricags/FairPlayCombined/wiki/Azure-AI-Content-Safety)
 # [Azure Open AI](https://github.com/pticostaricags/FairPlayCombined/wiki/Azure-Open-AI)
-# Azure Video Indexer
-# Azure Translator
-# Entity Framework Core
-# Google Gemini
-# DALL·E 3
-# PayPal Integration
-# Globalization and Localization
-# Semantic Kernel
+# [Azure Video Indexer](https://github.com/pticostaricags/FairPlayCombined/wiki/Azure-Video-Indexer)
+# [Azure Translator](https://github.com/pticostaricags/FairPlayCombined/wiki/Azure-Translator)
+# [Entity Framework Core](https://github.com/pticostaricags/FairPlayCombined/wiki/Entity-Framework-Core)
+# [Google Gemini](https://github.com/pticostaricags/FairPlayCombined/wiki/Google-Gemini)
+# [DALL·E 3](https://github.com/pticostaricags/FairPlayCombined/wiki/DALL%C2%B7E-3)
+# [PayPal Integration](https://github.com/pticostaricags/FairPlayCombined/wiki/PayPal-Integration)
+# [Globalization and Localization](https://github.com/pticostaricags/FairPlayCombined/wiki/Globalization-and-Localization)
+# [Semantic Kernel](https://github.com/pticostaricags/FairPlayCombined/wiki/Semantic-Kernel)
