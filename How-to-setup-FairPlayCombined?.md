@@ -87,9 +87,11 @@ Learn how to use it here: https://dotnet.microsoft.com/en-us/apps/machinelearnin
       * true/false. Indicates if the AppHost should start the respective project.
     * HumansPhotosDirectory
 
-**NOTE:**: If you want to use a container-based database, then, include the following flags in your user secrets:
+**NOTE: **If you want to use a container-based database, then, include the following flags in your user secrets:
+
 * "UseDatabaseContainer": true
 * "Parameters:FairPlayCombinedDbServer-password": "REPLACE WITH YOUR PASSWORD"
+
 
 For the first run, only set the admin portal to true, run it, create a new user and login, then navigate to "ConfigurationSecretsManage",
 once there you have to setup the rest of the configuration.
