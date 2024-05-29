@@ -100,6 +100,8 @@ once there you have to setup the rest of the configuration.
 
 Once you have configured everything you can stop the app, set true for the flag of the projects you want to run and use the other applications.
 
+NOTE: Platform make use of data-driven localization, the tables are empty by default. In order to fill the data, you must set the system to execute the project "FairPlayCombined.LocalizationGenerator", by setting the "AddLocalizationGenerator" flag to true, it makes use of Azure Open AI service, you must make sure, you have previously already configured the services from the Admin Portal.
+
 ## Generating Test Data
 Due to their nature, some of the FairPlay applications functionality can be used only when there are multiple systems, FairPlayCombined has consider that and has integrated some Test Data generators to make your development process easier.
 
@@ -122,7 +124,7 @@ Ignore the GeoData XML errors.
 * Start Docker Desktop.
 * In Visual Studio Main Menu select: "Test", and then "Run All Tests"., Test Explorer will be opened Tests will be started.
 
-**Note:** Tests using paid services will not run by default. Files containing tests using paid services will be inside a if/endif precondition:
+**Note: **Tests using paid services will not run by default. Files containing tests using paid services will be inside a if/endif precondition:
 
 **#if Debug_Enable_Paid_Tests**
 
