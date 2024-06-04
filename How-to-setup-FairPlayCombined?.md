@@ -92,6 +92,7 @@ Learn how to use it here: https://dotnet.microsoft.com/en-us/apps/machinelearnin
 * "UseDatabaseContainer": true
 * "Parameters:FairPlayCombinedDbServer-password": "REPLACE WITH YOUR PASSWORD"
 
+NOTE: Before running the apps, make sure to start Docker Desktop.
 
 For the first run, only set the admin portal to true, run it, create a new user and login, then navigate to "ConfigurationSecretsManage",
 once there you have to setup the rest of the configuration.
