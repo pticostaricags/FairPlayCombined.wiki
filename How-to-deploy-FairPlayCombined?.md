@@ -15,3 +15,9 @@ Before reading this page, it is recommended you first read the official [.NET As
 
 
 NOTE: If you try to navigate to the apps using the url shown in your .NET Aspire Dashboard, you will not be able to load the apps yet, there is pending configuration.
+
+* Navigate to each of the container apps in the Ingress menu, there, set the app to allow traffic from anywhere.
+
+See more here: [Configure Ingress for your app in Azure Container Apps](https://learn.microsoft.com/en-us/azure/container-apps/ingress-how-to?pivots=azure-portal#enable-ingress)
+
+Note: We are working on doing this automatically.
