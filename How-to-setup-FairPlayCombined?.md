@@ -26,6 +26,13 @@ Azure Video Indexer Documentation: https://learn.microsoft.com/en-us/azure/azure
 
 Azure Content Safety documentation: https://learn.microsoft.com/en-us/azure/ai-services/content-safety/
 
+### SendGrid
+
+For production scenarios, the platform use of SendGrid for sending emails, you can create your SendGrid account through the Azure Portal.
+You will still need to create  SendGrid API Key to be able to send email.
+
+For Development scenarios, you can configure the app to just use MailDev.
+
 ## Pre-Requisites
 * Install the latest version of Docker Desktop.
 * Install latest version of Visual Studio Preview, including the .NET Aspire SDK feature from the Individual Components tab.
