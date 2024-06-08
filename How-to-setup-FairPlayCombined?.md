@@ -93,6 +93,16 @@ Learn how to use it here: https://dotnet.microsoft.com/en-us/apps/machinelearnin
     * AddFairPlayBudget: 
       * true/false. Indicates if the AppHost should start the respective project.
     * HumansPhotosDirectory
+    * UseSendGrid
+      * true/false. Use true for using SendGrid, false for using MailDev.
+    * SMTPServer: Only required when using SendGrid. Leave it blank if using MailDev.
+    * SMTPUsername: Only required when using SendGrid, value will be "apikey". Leave it blank if using MailDev.
+    * SMTPPassword: Only required when using SendGrid, value will be the actual value of your API Key. Leave it blank if using MailDev.
+    * SMTPPort: 25
+    * UseSSLForSMTP: false
+    * EmailFrom: The value that will be shown in the from when sending messages, when using SendGrid, it must be the same you configured in SendGrid's portal.
+
+Note: For now, we are not using SSL for sending emails, though we will use it in the future before releasing the platform for production purposes.
 
 **NOTE: **If you want to use a container-based database, then, include the following flags in your user secrets:
 
