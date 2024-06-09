@@ -6,12 +6,22 @@ Before reading this page, it is recommended you first read the official [.NET As
 
 `winget install microsoft.azd`
 
-* Make sure to configure your secrets.json with all the require secrets and enabling only the projects you want deployed.
+* Make sure to configure your secrets.json with all the required secrets and enable only the projects you want deployed.
 
-* In the same command prompt navigate to the project directory containing the file "GenerateAspireManifest.bat". This file is to create a deployment manifest if desired, for now, just ignore it.
-* Run azd init, it will ask you a name, this is the name that will be used your your new Azure Resource Group, make sure to use one that does not exist yet.
+* In the same command prompt navigate to the directory containing the file "GenerateAspireManifest.bat". This file is to create a deployment manifest if desired, for now, just ignore it.
+* Run azd init, it will ask you a name, this is the name that will be used for your new Azure Resource Group, make sure to use one that does not exist yet.
 * Run azd up, the process will request your subscription, the region and the database connectionstring, fill the values.
-* One the process finished it will give you your .NET Aspire Dashboard Url, if it loads correctly, your deployment is successful.
+* Once the process finishes it will give show your .NET Aspire Dashboard Url, if it loads correctly, your deployment is successful.
+
+Note: Before running any of the main apps, you must do the following
+* Navigate to the Admin Portal.
+* Register a new user
+* Manually set that user rule to be "SystemAdmin", through an sql script.
+* Log in to the admin portal with your admin user.
+* Navigate to the Configure Secrets page, and input all of the configuration values.
+* Once that's done you should be able to run the main apps.
+
+Note: You may need to restart the VideoIndexing service, since it would probably have failed trying to find the configuration secrets before you add them.
 
 ## Configuring Custom Domains
 Real World production applications often have custom domains, you can configure it through the Azure Portal.
