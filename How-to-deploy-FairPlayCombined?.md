@@ -13,11 +13,19 @@ Before reading this page, it is recommended you first read the official [.NET As
 * Run azd up, the process will request your subscription, the region and the database connectionstring, fill the values.
 * One the process finished it will give you your .NET Aspire Dashboard Url, if it loads correctly, your deployment is successful.
 
+## Configuring Custom Domains
+Real World production applications often have custom domains, you can configure it through the Azure Portal.
+Follow the Azure documentation to configure them: 
 
-NOTE: If you try to navigate to the apps using the url shown in your .NET Aspire Dashboard, you will not be able to load the apps yet, there is pending configuration.
+[Custom domain names and bring your own certificates in Azure Container Apps](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates)
 
-* Navigate to each of the container apps in the Ingress menu, there, set the app to allow traffic from anywhere.
 
-See more here: [Configure Ingress for your app in Azure Container Apps](https://learn.microsoft.com/en-us/azure/container-apps/ingress-how-to?pivots=azure-portal#enable-ingress)
+Note: If you use Custom Domains, and re-deploy your app, the deployment process will delete the custom domains. 
+See the following GitHub items:
+* [Which is the correct way to do subsequent deployments?](https://github.com/dotnet/aspire/discussions/4433)
+* [Custom domain name for Container app](https://github.com/dotnet/aspire/issues/1498)
+* [[ACA] Persist current custom domain](https://github.com/Azure/azure-dev/pull/3955)
 
-Note: We are working on doing this automatically.
+According to the threads, for now, you should be able to persist your custom domains using the following command before re-deploying your app.
+
+`azd config set alpha.aca.persistDomains on`
