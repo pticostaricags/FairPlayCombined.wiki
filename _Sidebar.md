@@ -4,4 +4,5 @@
 * [FairPlayTube](https://github.com/pticostaricags/FairPlayCombined/wiki/FairPlayTube)
 * [How to setup FairPlayCombined?](https://github.com/pticostaricags/FairPlayCombined/wiki/How-to-setup-FairPlayCombined%3F)
 * [How to deploy FairPlayCombined?](https://github.com/pticostaricags/FairPlayCombined/wiki/How-to-deploy-FairPlayCombined%3F)
+* [How to troubleshoot FairPlayCombined?](https://github.com/pticostaricags/FairPlayCombined/wiki/How-to-troubleshoot-FairPlayCombined-deployed-apps%3F)
 * [Tutorials](https://github.com/pticostaricags/FairPlayCombined/wiki/Tutorials)
