@@ -71,4 +71,4 @@ If some applications, such as FairPlayTube, you may get an error like the one in
 ![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/28996f15-ac8a-4a93-bc0d-dbcc561d8e66)
 
 If you get that error, enable Session Affinity in your Container App. For now, this process must be done manually.
-To stay updated on progress for this within .NET Aspire [see this GitHub Issue](https://github.com/dotnet/aspire/issues/1660)
+To stay updated on progress for this within .NET Aspire [see this GitHub Issue](https://github.com/dotnet/aspire/issues/1660) and [comment](https://github.com/dotnet/aspire/issues/1660#issuecomment-2157982755)
