@@ -3,6 +3,11 @@ Before reading this page, it is recommended you first read the official [.NET As
 ## Pre-Requisites
 Follow the following first [How-to-setup-FairPlayCombined](https://github.com/pticostaricags/FairPlayCombined/wiki/How-to-setup-FairPlayCombined%3F)
 
+### Database
+* Create an Azure SQL Database, given that the platform uses background service, which are querying the database very often, it is recommended you use a DTU-based database.
+* Configure the database server to allow connections from other Azure Resources.
+* Save the connectionstring to use it later.
+
 ## Deployment Steps
 
 * Make sure to install Azure Developer CLI by, you can do it by running the following in a command prompt:
