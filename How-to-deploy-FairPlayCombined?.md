@@ -72,3 +72,11 @@ If some applications, such as FairPlayTube, you may get an error like the one in
 
 If you get that error, enable Session Affinity in your Container App. For now, this process must be done manually.
 To stay updated on progress for this within .NET Aspire [see this GitHub Issue](https://github.com/dotnet/aspire/issues/1660) and [comment](https://github.com/dotnet/aspire/issues/1660#issuecomment-2157982755)
+
+## Localization Resources
+If you run the app, you may notice some text shows the values of the Resource Keys.
+To fix this, make sure to run the "LocalizationGenerator" service from your development environment.
+The service will inspect the code for the Resource Keys and translate them.
+This process needs to be executed only in two situations:
+* Initial Setup
+* New Resource Keys Added
