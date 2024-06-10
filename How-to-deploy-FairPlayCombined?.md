@@ -65,3 +65,9 @@ If you upload videos and try to play them after from the Home Page, you may get 
 To fix the issue, you need enable CORS in the Storage Account:
 * Allowed origins: https://*.yourdomain
 * Allowed methods: GET
+
+## Session Affinity
+If some applications, such as FairPlayTube, you may get an error like the one in the image below.
+![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/28996f15-ac8a-4a93-bc0d-dbcc561d8e66)
+
+If you get that error, enable Session Affinity in your Container App. For now, this process must be done manually.
