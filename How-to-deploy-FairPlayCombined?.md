@@ -59,3 +59,9 @@ If persistDomains does not show in the list, then proceed to install this versio
 `azd config set alpha.aca.persistDomains on`
 
 Now custom domains should persist after re-deployments.
+
+## CORS
+If you upload videos and try to play them after from the Home Page, you may get a CORS error on the Storage Account supporting your Azure Video Indexer Account.
+To fix the issue, you need enable CORS in the Storage Account:
+* Allowed origins: https://*.yourdomain
+* Allowed methods: GET
