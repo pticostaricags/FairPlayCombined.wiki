@@ -37,5 +37,17 @@ See the following GitHub items:
 * [[ACA] Persist current custom domain](https://github.com/Azure/azure-dev/pull/3955)
 
 According to the threads, for now, you should be able to persist your custom domains using the following command before re-deploying your app.
+Check if you have an azd version supporting the feature flag
+
+* Run 
+
+`azd list-alpha`
+
+If persistDomains does not show in the list, then proceed to install this version of the CLI.
+[Azure Dev CLI Install Instructions](https://github.com/Azure/azure-dev/pull/3955#issuecomment-2130716734)
+
+* Now run
 
 `azd config set alpha.aca.persistDomains on`
+
+Now custom domains should persist after re-deployments.
