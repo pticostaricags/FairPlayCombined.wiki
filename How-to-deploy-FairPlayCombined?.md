@@ -1,5 +1,8 @@
 Before reading this page, it is recommended you first read the official [.NET Aspire Deployment Documentation](https://learn.microsoft.com/en-us/dotnet/aspire/deployment/overview)
 
+## Pre-Requisites
+Follow the following first [How-to-setup-FairPlayCombined](https://github.com/pticostaricags/FairPlayCombined/wiki/How-to-setup-FairPlayCombined%3F)
+
 ## Deployment Steps
 
 * Make sure to install Azure Developer CLI by, you can do it by running the following in a command prompt:
