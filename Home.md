@@ -2,10 +2,12 @@
 ![image](https://github.com/pticostaricags/FairPlayCombined/assets/3481899/52eede7d-c4d3-4cfb-bab4-4dec9efda41c)
 
 Hello!, thank you for visiting the repository.
-This repo is an educational demo project, the objective being exploring the capabilities of .NET Aspire,
-along with many of the cool features in the latest versions of .NET (as of November 2023 it being .NET 8).
 
-### What you will learn with this repo?
+This repo contains the source code for the latest version of the FairPlay products, a set of pre-built open-source customizable solutions made for entrepreneurs.
+
+This repo is also an educational tool, where students and developers will learn how to use the technologies involved in the projects.
+
+### What will you learn with this repo?
 So far these are some of the things you will learn from this repository
 * Basics of .NET Aspire
   * Centralizing Configuration and Secrets
