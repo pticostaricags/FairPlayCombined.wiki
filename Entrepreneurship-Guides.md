@@ -3,6 +3,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 ## First-time Founders
 * [Why Startup Founders Should Launch Companies Sooner Than They Think](https://youtu.be/Nsx5RDVKZSk)
 * [Why This Is The Perfect Time To Start A Startup](https://youtu.be/0TNTlMZFTWw)
+* [When Should You Trust Your Gut?](https://youtu.be/2ViqdR5E2wU)
 
 
 ## Finding Customers
