@@ -23,6 +23,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [Consumer Startup Metrics | Startup School](https://youtu.be/fdD4y4Civp4)
 * [B2B Startup Metrics | Startup School](https://youtu.be/_mKeVGSqQac)
 * [How To Build A Tech Startup With No Technical Skills](https://youtu.be/ZpKu2wvquWg)
+* [Design Tips to Convert More Customers | Design Review](https://youtu.be/tJTxDqjO4vg)
 
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
