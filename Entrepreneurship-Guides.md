@@ -22,6 +22,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [The Truth About Building AI Startups Today](https://youtu.be/TwDJhUJL-5o)
 * [Consumer Startup Metrics | Startup School](https://youtu.be/fdD4y4Civp4)
 * [B2B Startup Metrics | Startup School](https://youtu.be/_mKeVGSqQac)
+* [How To Build A Tech Startup With No Technical Skills](https://youtu.be/ZpKu2wvquWg)
 
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
