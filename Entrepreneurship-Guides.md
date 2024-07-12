@@ -7,6 +7,9 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [Building Confidence In Yourself and Your Ideas](https://youtu.be/al-15mMAS18)
 * [Do Technical Founders Need Business Co-Founders?](https://youtu.be/43RhhwpiSk0)
 
+## Finding Co-Founders
+* [60 Startup Founders Share How They Met Their Co-Founder](https://youtu.be/IyhLAbqDw0k)
+
 
 ## Finding Customers
 * [How to identify your ideal customers with Ahmad Fareed Al Saif](https://www.youtube.com/watch?v=omdhlNThLlA)
