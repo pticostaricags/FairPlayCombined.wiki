@@ -29,6 +29,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 ## Others
 * [10 People + AI = Billion Dollar Company?](https://youtu.be/CKvo_kQbakU)
 * [How New Technology Creates New Businesses](https://youtu.be/KxjPgGLVJSg)
+* [Critiquing Software Startup Websites with CEO of Glide](https://youtu.be/CYdsh1FhpI4)
 
 ## Founders Networks and Programs
 * [The Founder Institute](https://fi.co/)
