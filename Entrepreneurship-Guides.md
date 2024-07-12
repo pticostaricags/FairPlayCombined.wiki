@@ -13,6 +13,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 ## Startups Success
 * [How to Stand Out in the Startup World with Mike Maples Jr.](https://youtu.be/Hod_-2sAbck)
 * [Most Important Lifestyle Habits Of Successful Founders](https://youtu.be/0IShllkCHtY)
+* [Why Founders Shouldn't Think Like Investors](https://youtu.be/SMi3JO-hsyY)
 
 
 ## Others
