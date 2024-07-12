@@ -15,7 +15,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [Most Important Lifestyle Habits Of Successful Founders](https://youtu.be/0IShllkCHtY)
 
 
-# Others
+## Others
 * [10 People + AI = Billion Dollar Company?](https://youtu.be/CKvo_kQbakU)
 * [How New Technology Creates New Businesses](https://youtu.be/KxjPgGLVJSg)
 
