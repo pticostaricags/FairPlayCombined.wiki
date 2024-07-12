@@ -5,6 +5,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [Why This Is The Perfect Time To Start A Startup](https://youtu.be/0TNTlMZFTWw)
 * [When Should You Trust Your Gut?](https://youtu.be/2ViqdR5E2wU)
 * [Building Confidence In Yourself and Your Ideas](https://youtu.be/al-15mMAS18)
+* [Do Technical Founders Need Business Co-Founders?](https://youtu.be/43RhhwpiSk0)
 
 
 ## Finding Customers
