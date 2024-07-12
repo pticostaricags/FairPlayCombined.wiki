@@ -9,6 +9,9 @@ If you ware an entrepreneur launching a new company, the resources in here might
 ## Startups Success
 * [How to Stand Out in the Startup World with Mike Maples Jr.](https://youtu.be/Hod_-2sAbck)
 
+# Others
+* [10 People + AI = Billion Dollar Company?](https://youtu.be/CKvo_kQbakU)
+
 
 ## Founders Networks and Programs
 * [The Founder Institute](https://fi.co/)
