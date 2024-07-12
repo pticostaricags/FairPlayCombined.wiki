@@ -25,6 +25,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [How To Build A Tech Startup With No Technical Skills](https://youtu.be/ZpKu2wvquWg)
 * [Design Tips to Convert More Customers | Design Review](https://youtu.be/tJTxDqjO4vg)
 * [Startup Experts Reveal Their Top Productivity Advice](https://youtu.be/nF_YWdz6S0Y)
+* [How I built a $275 million biotech company from nothing](https://youtu.be/R2fAYn8R318)
 
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
