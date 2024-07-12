@@ -20,6 +20,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [Why Founders Shouldn't Think Like Investors](https://youtu.be/SMi3JO-hsyY)
 * [Does Your Startup Website Pass The First Impression Test? | Design Review](https://youtu.be/pqwOL6YfRIo)
 * [The Truth About Building AI Startups Today](https://youtu.be/TwDJhUJL-5o)
+* [Consumer Startup Metrics | Startup School](https://youtu.be/fdD4y4Civp4)
 
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
