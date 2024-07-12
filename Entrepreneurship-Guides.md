@@ -15,6 +15,8 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [Most Important Lifestyle Habits Of Successful Founders](https://youtu.be/0IShllkCHtY)
 * [Why Founders Shouldn't Think Like Investors](https://youtu.be/SMi3JO-hsyY)
 
+## Scalability
+* [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
 
 ## Others
 * [10 People + AI = Billion Dollar Company?](https://youtu.be/CKvo_kQbakU)
