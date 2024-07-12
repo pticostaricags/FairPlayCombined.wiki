@@ -10,6 +10,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 
 ## Finding Customers
 * [How to identify your ideal customers with Ahmad Fareed Al Saif](https://www.youtube.com/watch?v=omdhlNThLlA)
+* [50 Founders Share How They Got Their First Customers](https://youtu.be/NZp5j5hvn9I)
 
 ## Pitch Strategy
 * [How To Perfectly Pitch Your Seed Stage Startup With Y Combinator's Michael Seibel](https://youtu.be/lw2X3PxKlAY)
