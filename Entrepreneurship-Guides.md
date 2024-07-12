@@ -21,6 +21,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [Does Your Startup Website Pass The First Impression Test? | Design Review](https://youtu.be/pqwOL6YfRIo)
 * [The Truth About Building AI Startups Today](https://youtu.be/TwDJhUJL-5o)
 * [Consumer Startup Metrics | Startup School](https://youtu.be/fdD4y4Civp4)
+* [B2B Startup Metrics | Startup School](https://youtu.be/_mKeVGSqQac)
 
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
