@@ -62,6 +62,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [A Decade of Learnings from Y Combinator's CEO Michael Seibel](https://youtu.be/0MGNf1BIuxA)
 * [Why 90% of Startup CEOs Are Failing](https://youtu.be/aOGMymXPgrk)
 * [How I Built A $4B Startup Called Webflow](https://youtu.be/6Bso2GYLoME)
+* [You will be executing immediately in 20 minutes](https://youtu.be/5mGMDdT6YrM)
 
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
