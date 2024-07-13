@@ -41,6 +41,9 @@ If you ware an entrepreneur launching a new company, the resources in here might
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
 
+## Business Models
+* [Startup Business Models and Pricing](https://youtu.be/oWZbWzAyHAE)
+
 ## Building Product
 * [How to Build An MVP](https://youtu.be/QRZ_l7cVzzU)
 
