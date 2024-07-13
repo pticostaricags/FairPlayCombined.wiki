@@ -40,6 +40,9 @@ If you ware an entrepreneur launching a new company, the resources in here might
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
 
+## Building Product
+* [How to Build An MVP](https://youtu.be/QRZ_l7cVzzU)
+
 ## Others
 * [10 People + AI = Billion Dollar Company?](https://youtu.be/CKvo_kQbakU)
 * [How New Technology Creates New Businesses](https://youtu.be/KxjPgGLVJSg)
