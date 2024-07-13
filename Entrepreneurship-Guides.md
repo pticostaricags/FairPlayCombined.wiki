@@ -69,6 +69,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 
 ## Business Models
 * [Startup Business Models and Pricing](https://youtu.be/oWZbWzAyHAE)
+* [Designing a Customer-Centric Business Model](https://youtu.be/L1Km-hJt-uI)
 
 ## Sales
 * [How to Sell by Tyler Bosmeny](https://youtu.be/xZi4kTJG-LE)
