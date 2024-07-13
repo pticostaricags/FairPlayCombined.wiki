@@ -8,6 +8,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [Building Confidence In Yourself and Your Ideas](https://youtu.be/al-15mMAS18)
 * [Do Technical Founders Need Business Co-Founders?](https://youtu.be/43RhhwpiSk0)
 * [Where Do Great Startup Ideas Come From](https://youtu.be/Jcuqq48CNj8)
+* [Successful Founders Are OK With Rejection – Dalton Caldwell and Michael Seibel](https://youtu.be/zB_SkaERWZY)
 
 ## Evaluating Ideas
 * [How to Get and Evaluate Startup Ideas](https://youtu.be/Th8JoIan4dg)
