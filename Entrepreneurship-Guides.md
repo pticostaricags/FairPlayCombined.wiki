@@ -27,6 +27,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [How To Perfectly Pitch Your Seed Stage Startup With Y Combinator's Michael Seibel](https://youtu.be/lw2X3PxKlAY)
 
 ## Startups Success
+* [Tips For Technical Startup Founders](https://youtu.be/rP7bpYsfa6Q)
 * [Why You Shouldn't Copy Your Tech Idols](https://youtu.be/09mXPGVkfVA)
 * [How to Stand Out in the Startup World with Mike Maples Jr.](https://youtu.be/Hod_-2sAbck)
 * [Most Important Lifestyle Habits Of Successful Founders](https://youtu.be/0IShllkCHtY)
