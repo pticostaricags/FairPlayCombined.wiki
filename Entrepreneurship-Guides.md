@@ -37,6 +37,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [Startup Experts Reveal Their Top Productivity Advice](https://youtu.be/nF_YWdz6S0Y)
 * [How I built a $275 million biotech company from nothing](https://youtu.be/R2fAYn8R318)
 * [Why You Shouldn't Copy Your Tech Idols](https://youtu.be/09mXPGVkfVA)
+* [How Future Billionaires Get Sh*t Done](https://youtu.be/ephzgxgOjR0)
 
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
