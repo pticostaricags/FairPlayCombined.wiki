@@ -55,7 +55,6 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [What Basic Game Theory Teaches Us About Startups](https://youtu.be/gUuQsMERjUc)
 * [Getting Into Y Combinator - TWICE!](https://youtu.be/ZA_WqDO47-E)
 * [The Student's Guide To Becoming A Successful Startup Founder](https://youtu.be/O5KCB2p6SB8)
-* [Building an MVP for non-technical founders](https://youtu.be/fcfVjd_oV1I)
 * [A Decade of Learnings from Y Combinator's CEO Michael Seibel](https://youtu.be/0MGNf1BIuxA)
 
 ## Scalability
@@ -74,6 +73,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [How to Build An MVP](https://youtu.be/QRZ_l7cVzzU)
 * [Simple Products That Became Big Companies – Dalton Caldwell and Michael Seibel](https://youtu.be/G7TMqY7gkGY)
 * [Michael Seibel - Building Product](https://youtu.be/C27RVio2rOs)
+* [Building an MVP for non-technical founders](https://youtu.be/fcfVjd_oV1I)
 
 ## Product Market Fit
 * [The Real Product Market Fit by Michael Seibel](https://youtu.be/FBOLk9s9Ci4)
