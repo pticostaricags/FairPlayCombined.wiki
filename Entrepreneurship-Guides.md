@@ -23,6 +23,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 ## Customers Related
 * [Secrets You Can Learn From Your Customers](https://youtu.be/IdwYMfM2QMs)
 * [How To Talk To Users](https://youtu.be/z1iF1c8w5Lg)
+* [Eric Migicovsky - How to Talk to Users](https://youtu.be/MT4Ig2uqjTc)
 
 ## Pitch Strategy
 * [How To Perfectly Pitch Your Seed Stage Startup With Y Combinator's Michael Seibel](https://youtu.be/lw2X3PxKlAY)
