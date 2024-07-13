@@ -58,6 +58,9 @@ If you ware an entrepreneur launching a new company, the resources in here might
 ## Business Models
 * [Startup Business Models and Pricing](https://youtu.be/oWZbWzAyHAE)
 
+## Sales
+* [How to Sell by Tyler Bosmeny](https://youtu.be/xZi4kTJG-LE)
+
 ## Building Product
 * [How to Build An MVP](https://youtu.be/QRZ_l7cVzzU)
 * [Simple Products That Became Big Companies – Dalton Caldwell and Michael Seibel](https://youtu.be/G7TMqY7gkGY)
