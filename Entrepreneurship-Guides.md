@@ -1,6 +1,7 @@
 If you ware an entrepreneur launching a new company, the resources in here might be helpful.
 
 ## First-time Founders
+* [What Makes The Top 10% Of Founders Different? - Michael Seibel](https://youtu.be/ZtfTOuSHGg8)
 * [Should You Start A Startup?](https://youtu.be/BUE-icVYRFU)
 * [Why Startup Founders Should Launch Companies Sooner Than They Think](https://youtu.be/Nsx5RDVKZSk)
 * [Why This Is The Perfect Time To Start A Startup](https://youtu.be/0TNTlMZFTWw)
