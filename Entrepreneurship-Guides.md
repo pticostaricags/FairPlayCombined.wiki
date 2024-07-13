@@ -71,6 +71,8 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [5 Ways Startups Die: Why Big Company Managers Fail (How to deprogram it)](https://youtu.be/t6i5H4C7Mhk)
 * [The 5 things that kill startups after their seed rounds with Michael Seibel, CEO of Y Combinator](https://youtu.be/Dgmmje5WHWA)
 
+* [What Makes a Strong Startup CEO (Startup Mini-Series)](https://youtu.be/A3u67X2fo-g)
+
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
 * [Do 10 things that don’t scale](https://youtu.be/9YDGuAFndNo)
