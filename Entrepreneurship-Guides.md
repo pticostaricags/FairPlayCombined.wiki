@@ -82,6 +82,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 
 ## Sales
 * [How to Sell by Tyler Bosmeny](https://youtu.be/xZi4kTJG-LE)
+* [30 Years of Sales Knowledge in 28 Minutes](https://youtu.be/amdXa3CfzHw)
 
 ## Building Product
 * [Michael Seibel - How to Plan an MVP](https://youtu.be/1hHMwLxN6EM)
