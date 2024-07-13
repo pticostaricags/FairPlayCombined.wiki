@@ -2,6 +2,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 
 ## First-time Founders
 
+* [The Biggest Mistakes First-Time Founders Make - Michael Seibel](https://youtu.be/D56QeyyQMLI)
 * [5 Mental Models to Think Like a Strategic Genius](https://youtu.be/S5SBcAuqCSg)
 * [Simon Sinek Masterclass: The Key Steps To Finding Your Purpose](https://youtu.be/XZ5NaZ2Ucdo)
 * [What Makes The Top 10% Of Founders Different? - Michael Seibel](https://youtu.be/ZtfTOuSHGg8)
