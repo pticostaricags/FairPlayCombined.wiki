@@ -56,6 +56,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [Getting Into Y Combinator - TWICE!](https://youtu.be/ZA_WqDO47-E)
 * [The Student's Guide To Becoming A Successful Startup Founder](https://youtu.be/O5KCB2p6SB8)
 * [Building an MVP for non-technical founders](https://youtu.be/fcfVjd_oV1I)
+* [A Decade of Learnings from Y Combinator's CEO Michael Seibel](https://youtu.be/0MGNf1BIuxA)
 
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
