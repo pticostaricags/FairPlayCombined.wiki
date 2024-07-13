@@ -91,6 +91,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [Startup Experts Reveal Their Favorite Pivot Stories](https://youtu.be/DmehFuCMtvc)
 * [How To Change The World? Get The Small Things Right – Dalton Caldwell and Michael Seibel](https://youtu.be/qnav9vgHDHs)
 * [Top Ways Startups Waste Money](https://youtu.be/BtzUo6vL3Iw)
+* [The Truth About Y Combinator](https://youtu.be/DOez-RwJ7mg)
 
 ## Founders Networks and Programs
 * [The Founder Institute](https://fi.co/)
