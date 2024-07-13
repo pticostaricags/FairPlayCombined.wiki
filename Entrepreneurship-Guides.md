@@ -66,6 +66,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [50 Founders Share Why They Applied To Y Combinator](https://youtu.be/HQjjgi6271k)
 * [Critiquing Startup Mobile Apps with Glide CEO](https://youtu.be/4N55fVuxxOg)
 * [Startup Experts Reveal Their Favorite Pivot Stories](https://youtu.be/DmehFuCMtvc)
+* [How To Change The World? Get The Small Things Right – Dalton Caldwell and Michael Seibel](https://youtu.be/qnav9vgHDHs)
 
 ## Founders Networks and Programs
 * [The Founder Institute](https://fi.co/)
