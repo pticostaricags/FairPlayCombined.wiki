@@ -69,6 +69,9 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [Simple Products That Became Big Companies – Dalton Caldwell and Michael Seibel](https://youtu.be/G7TMqY7gkGY)
 * [Michael Seibel - Building Product](https://youtu.be/C27RVio2rOs)
 
+## Product Market Fit
+* [The Real Product Market Fit by Michael Seibel](https://youtu.be/FBOLk9s9Ci4)
+
 ## Fundraising
 * [How Startup Fundraising Works](https://youtu.be/zBUhQPPS9AY)
 
