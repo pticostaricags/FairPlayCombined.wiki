@@ -1,6 +1,7 @@
 If you ware an entrepreneur launching a new company, the resources in here might be helpful.
 
 ## First-time Founders
+* [Simon Sinek Masterclass: The Key Steps To Finding Your Purpose](https://youtu.be/XZ5NaZ2Ucdo)
 * [What Makes The Top 10% Of Founders Different? - Michael Seibel](https://youtu.be/ZtfTOuSHGg8)
 * [Should You Start A Startup?](https://youtu.be/BUE-icVYRFU)
 * [Why Startup Founders Should Launch Companies Sooner Than They Think](https://youtu.be/Nsx5RDVKZSk)
