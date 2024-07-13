@@ -52,6 +52,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [The Secrets To Setting Smarter Goals](https://youtu.be/rE2XaBGHN2I)
 * [Lessons from a 2-time unicorn builder, 50-time startup advisor and 20-time board member | Uri Levine](https://youtu.be/Cj4ORGGEJcA)
 * [What Basic Game Theory Teaches Us About Startups](https://youtu.be/gUuQsMERjUc)
+* [Getting Into Y Combinator - TWICE!](https://youtu.be/ZA_WqDO47-E)
 
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
