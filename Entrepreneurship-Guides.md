@@ -42,6 +42,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [How I built a $275 million biotech company from nothing](https://youtu.be/R2fAYn8R318)
 * [Why You Shouldn't Copy Your Tech Idols](https://youtu.be/09mXPGVkfVA)
 * [How Future Billionaires Get Sh*t Done](https://youtu.be/ephzgxgOjR0)
+* [How I got into Y Combinator with a 4 day old idea as a college student [storytime]](https://youtu.be/3QwYdu9Te7w)
 
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
