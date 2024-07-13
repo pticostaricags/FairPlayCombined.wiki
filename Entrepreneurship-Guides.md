@@ -24,6 +24,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 ## Finding Customers
 * [How to identify your ideal customers with Ahmad Fareed Al Saif](https://www.youtube.com/watch?v=omdhlNThLlA)
 * [50 Founders Share How They Got Their First Customers](https://youtu.be/NZp5j5hvn9I)
+* [Reid Hoffman On How To Hack Your First 100 Users](https://youtu.be/w2nrXTy47Gc)
 
 ## Customers Related
 * [Secrets You Can Learn From Your Customers](https://youtu.be/IdwYMfM2QMs)
