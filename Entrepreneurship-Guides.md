@@ -68,6 +68,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [How I Built A $4B Startup Called Webflow](https://youtu.be/6Bso2GYLoME)
 * [You will be executing immediately in 20 minutes](https://youtu.be/5mGMDdT6YrM)
 * [6 Skills for Successful Startup Founders: Maximize your chances](https://youtu.be/WK_XwjhJl3k)
+* [5 Ways Startups Die: Why Big Company Managers Fail (How to deprogram it)](https://youtu.be/t6i5H4C7Mhk)
 
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
