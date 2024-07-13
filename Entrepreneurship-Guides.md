@@ -80,6 +80,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [Michael Seibel - Building Product](https://youtu.be/C27RVio2rOs)
 * [Building an MVP for non-technical founders](https://youtu.be/fcfVjd_oV1I)
 * [Value Props: Create a Product People Will Actually Buy](https://youtu.be/q8d9uuO1Cf4)
+* [How to Build a Product that Scales into a Company](https://youtu.be/r-98YRAF1dY)
 
 ## Product Market Fit
 * [The Real Product Market Fit by Michael Seibel](https://youtu.be/FBOLk9s9Ci4)
