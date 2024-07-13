@@ -47,6 +47,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [How I got into Y Combinator with a 4 day old idea as a college student [storytime]](https://youtu.be/3QwYdu9Te7w)
 * [Lessons from 1,000+ YC startups: Resilience, tar pit ideas, pivoting, more | Dalton Caldwell (YC)](https://youtu.be/m7LvNTbaqSI)
 * [The Secrets To Setting Smarter Goals](https://youtu.be/rE2XaBGHN2I)
+* [Lessons from a 2-time unicorn builder, 50-time startup advisor and 20-time board member | Uri Levine](https://youtu.be/Cj4ORGGEJcA)
 
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
