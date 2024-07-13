@@ -53,6 +53,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 
 ## Building Product
 * [How to Build An MVP](https://youtu.be/QRZ_l7cVzzU)
+* [Simple Products That Became Big Companies – Dalton Caldwell and Michael Seibel](https://youtu.be/G7TMqY7gkGY)
 
 ## Fundraising
 * [How Startup Fundraising Works](https://youtu.be/zBUhQPPS9AY)
