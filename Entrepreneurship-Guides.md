@@ -43,6 +43,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [Why You Shouldn't Copy Your Tech Idols](https://youtu.be/09mXPGVkfVA)
 * [How Future Billionaires Get Sh*t Done](https://youtu.be/ephzgxgOjR0)
 * [How I got into Y Combinator with a 4 day old idea as a college student [storytime]](https://youtu.be/3QwYdu9Te7w)
+* [Lessons from 1,000+ YC startups: Resilience, tar pit ideas, pivoting, more | Dalton Caldwell (YC)](https://youtu.be/m7LvNTbaqSI)
 
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
