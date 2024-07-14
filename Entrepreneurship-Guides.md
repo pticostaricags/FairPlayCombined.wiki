@@ -71,7 +71,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [You will be executing immediately in 20 minutes](https://youtu.be/5mGMDdT6YrM)
 * [6 Skills for Successful Startup Founders: Maximize your chances](https://youtu.be/WK_XwjhJl3k)
 * [5 Ways Startups Die: Why Big Company Managers Fail (How to deprogram it)](https://youtu.be/t6i5H4C7Mhk)
-* [The 5 things that kill startups after their seed rounds with Michael Seibel, CEO of Y Combinator](https://youtu.be/Dgmmje5WHWA
+* [The 5 things that kill startups after their seed rounds with Michael Seibel, CEO of Y Combinator](https://youtu.be/Dgmmje5WHWA)
 * [What Makes a Strong Startup CEO (Startup Mini-Series)](https://youtu.be/A3u67X2fo-g)
 * [B2B Sales for Startups Strategies, Tactics & Tradecraft - Session 2 || Harvard Alumni Entrepreneurs](https://youtu.be/A8Pl17h7h2Q)
 
