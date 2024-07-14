@@ -84,6 +84,9 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [Startup Business Models and Pricing](https://youtu.be/oWZbWzAyHAE)
 * [Designing a Customer-Centric Business Model](https://youtu.be/L1Km-hJt-uI)
 
+## Marketing
+* [Seth Godin - Everything You (probably) DON'T Know about Marketing](https://youtu.be/BPK_qzeH_yk)
+
 ## Sales
 * [How to Sell by Tyler Bosmeny](https://youtu.be/xZi4kTJG-LE)
 * [30 Years of Sales Knowledge in 28 Minutes](https://youtu.be/amdXa3CfzHw)
