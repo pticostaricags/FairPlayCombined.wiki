@@ -35,6 +35,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [Reid Hoffman On How To Hack Your First 100 Users](https://youtu.be/w2nrXTy47Gc)
 
 ## Customers Related
+* [Product Discovery and Development Strategies Masterclass with Moshe Mikanovsky](https://youtu.be/2r8AcULW2n8)
 * [Secrets You Can Learn From Your Customers](https://youtu.be/IdwYMfM2QMs)
 * [How To Talk To Users](https://youtu.be/z1iF1c8w5Lg)
 * [Eric Migicovsky - How to Talk to Users](https://youtu.be/MT4Ig2uqjTc)
