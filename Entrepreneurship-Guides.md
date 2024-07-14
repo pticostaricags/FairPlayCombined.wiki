@@ -87,6 +87,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 
 ## Marketing
 * [Seth Godin - Everything You (probably) DON'T Know about Marketing](https://youtu.be/BPK_qzeH_yk)
+* [The Marketing Expert: How to Get More Sales, Loyal Customers, and Bigger Promotions](https://youtu.be/vM_1G1LCotU)
 
 ## Sales
 * [How to Sell by Tyler Bosmeny](https://youtu.be/xZi4kTJG-LE)
