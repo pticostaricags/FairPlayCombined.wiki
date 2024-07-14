@@ -20,6 +20,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [The Secrets to YC's Essential Startup Advice with Y Combinator with Michael Seibel](https://youtu.be/MdykKrbDBwc)
 * [3 Tips to Nail the Y Combinator Interview](https://youtu.be/rfTgzA6iKZc)
 * [How To Compete With Amazon and Google](https://youtu.be/tzsmJtKZ2No)
+* [How to build your product strategy stack | Ravi Mehta (Tinder, Facebook, Tripadvisor, Outpace)](https://youtu.be/tncs0m5pmQg)
 
 ## Evaluating Ideas
 * [How to Get and Evaluate Startup Ideas](https://youtu.be/Th8JoIan4dg)
