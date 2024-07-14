@@ -2,6 +2,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 
 ## First-time Founders
 
+* [Expert Tips on Building Startup without Technical Co-Founders with Nelly Yusupova](https://youtu.be/72Zqhei0XGQ)
 * [Insights from Entrepreneurs Who Took the Leap with Alexander Leonida & Dan Huru](https://youtu.be/Lna7UtnqFAw)
 * [The Biggest Mistakes First-Time Founders Make - Michael Seibel](https://youtu.be/D56QeyyQMLI)
 * [5 Mental Models to Think Like a Strategic Genius](https://youtu.be/S5SBcAuqCSg)
