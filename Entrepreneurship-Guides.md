@@ -25,6 +25,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [How to build your product strategy stack | Ravi Mehta (Tinder, Facebook, Tripadvisor, Outpace)](https://youtu.be/tncs0m5pmQg)
 * [How Torrey Smith and Charlotte Aschim Went from Being Full-Time Employees to Startup Founders](https://youtu.be/2PAOnySobs8)
 * [How to Get Into Silicon Valley’s $600 Billion Startup School | The Circuit with Emily Chang](https://youtu.be/4VDZRR07Eqw)
+* [Managing Anxiety and Stress as a Startup Founder with Anna Mikeda](https://youtu.be/jNrTwoXcw5E)
 
 ## Evaluating Ideas
 * [How to Get and Evaluate Startup Ideas](https://youtu.be/Th8JoIan4dg)
