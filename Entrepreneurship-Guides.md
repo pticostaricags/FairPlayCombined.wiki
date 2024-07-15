@@ -123,6 +123,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [How Startup Fundraising Works](https://youtu.be/zBUhQPPS9AY)
 * [Should Your Startup Bootstrap or Raise Venture Capital?](https://youtu.be/D81y-kh11oI)
 * [Making Your Startup Attractive to Investors with Danny Matthews](https://youtu.be/APGFE6o_LbY)
+* [What Do Investors Look For in a Startup Founder with Kalsoom Lakhan](https://youtu.be/61R1BCZbrvg)
 
 ## Others
 * [10 People + AI = Billion Dollar Company?](https://youtu.be/CKvo_kQbakU)
