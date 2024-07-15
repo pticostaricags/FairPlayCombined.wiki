@@ -23,6 +23,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [3 Tips to Nail the Y Combinator Interview](https://youtu.be/rfTgzA6iKZc)
 * [How To Compete With Amazon and Google](https://youtu.be/tzsmJtKZ2No)
 * [How to build your product strategy stack | Ravi Mehta (Tinder, Facebook, Tripadvisor, Outpace)](https://youtu.be/tncs0m5pmQg)
+* [How Torrey Smith and Charlotte Aschim Went from Being Full-Time Employees to Startup Founders](https://youtu.be/2PAOnySobs8)
 
 ## Evaluating Ideas
 * [How to Get and Evaluate Startup Ideas](https://youtu.be/Th8JoIan4dg)
