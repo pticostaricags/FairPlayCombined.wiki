@@ -102,6 +102,9 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [How to Sell by Tyler Bosmeny](https://youtu.be/xZi4kTJG-LE)
 * [30 Years of Sales Knowledge in 28 Minutes](https://youtu.be/amdXa3CfzHw)
 
+## AI Related
+* [Guide to AI Safety and Compliance for Startups with Fion Lee-Madan](https://youtu.be/D7ZScNfzU6o)
+
 ## Building Product
 * [Michael Seibel - How to Plan an MVP](https://youtu.be/1hHMwLxN6EM)
 * [How to Build An MVP](https://youtu.be/QRZ_l7cVzzU)
