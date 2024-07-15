@@ -98,6 +98,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [The Marketing Expert: How to Get More Sales, Loyal Customers, and Bigger Promotions](https://youtu.be/vM_1G1LCotU)
 * [Branding & Marketing In The Age Of AI with Seth Godin](https://youtu.be/SJPUm4RAtvA)
 * [10 Marketing Strategies Guaranteed to Grow ANY Business (PROVEN & PROFITABLE)](https://youtu.be/IjS9eTpmhgk)
+* [Marketing Expert Reveals Secret For Building an Audience That Buys | Seth Godin](https://youtu.be/zglDZqfHPo4)
 
 ## Sales
 * [How to Sell by Tyler Bosmeny](https://youtu.be/xZi4kTJG-LE)
