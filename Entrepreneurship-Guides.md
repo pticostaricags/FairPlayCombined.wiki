@@ -87,6 +87,9 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [B2B Sales for Startups Strategies, Tactics & Tradecraft - Session 2 || Harvard Alumni Entrepreneurs](https://youtu.be/A8Pl17h7h2Q)
 * [Lessons Learned from Founding Udemy & Maven with Gagan Biyani](https://youtu.be/ouVOwIRyoOE)
 
+## Company Culture
+* [🚀 How to Build a Strong Company Culture in a Startup with Francesca Carlesi, CEO UK Revolut](https://youtu.be/lk2bYUq3-vY)
+
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
 * [Do 10 things that don’t scale](https://youtu.be/9YDGuAFndNo)
