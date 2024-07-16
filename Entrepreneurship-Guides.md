@@ -1,5 +1,8 @@
 If you are an entrepreneur launching a new company, the resources in here might be helpful.
 
+## Know Yourself
+* [How to Find Your Passion and Make it Your Job | Emma Rosen | TEDxYouth@Manchester](https://youtu.be/8Swu8iiuFx4)
+
 ## From Employees To Entrepreneurs
 * [Scott Wayman and Charles Masters Rodriguez on Making the Transition from Employee to Entrepreneur](https://youtu.be/v-lIdVjsp9I)
 * [How Torrey Smith and Charlotte Aschim Went from Being Full-Time Employees to Startup Founders](https://youtu.be/2PAOnySobs8)
