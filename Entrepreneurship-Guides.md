@@ -85,6 +85,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [The 5 things that kill startups after their seed rounds with Michael Seibel, CEO of Y Combinator](https://youtu.be/Dgmmje5WHWA)
 * [What Makes a Strong Startup CEO (Startup Mini-Series)](https://youtu.be/A3u67X2fo-g)
 * [B2B Sales for Startups Strategies, Tactics & Tradecraft - Session 2 || Harvard Alumni Entrepreneurs](https://youtu.be/A8Pl17h7h2Q)
+* [Lessons Learned from Founding Udemy & Maven with Gagan Biyani](https://youtu.be/ouVOwIRyoOE)
 
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
