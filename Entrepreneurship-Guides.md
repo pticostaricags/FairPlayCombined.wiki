@@ -1,8 +1,11 @@
 If you ware an entrepreneur launching a new company, the resources in here might be helpful.
 
+## From Employees To Entrepreneurs
+* [Scott Wayman and Charles Masters Rodriguez on Making the Transition from Employee to Entrepreneur](https://youtu.be/v-lIdVjsp9I)
+* [How Torrey Smith and Charlotte Aschim Went from Being Full-Time Employees to Startup Founders](https://youtu.be/2PAOnySobs8)
+
 ## First-time Founders
 
-* [Scott Wayman and Charles Masters Rodriguez on Making the Transition from Employee to Entrepreneur](https://youtu.be/v-lIdVjsp9I)
 * [Expert Tips on How to Go From Idea to Startup](https://youtu.be/F66agDujsNw)
 * [Expert Tips on Building Startup without Technical Co-Founders with Nelly Yusupova](https://youtu.be/72Zqhei0XGQ)
 * [Insights from Entrepreneurs Who Took the Leap with Alexander Leonida & Dan Huru](https://youtu.be/Lna7UtnqFAw)
@@ -23,7 +26,6 @@ If you ware an entrepreneur launching a new company, the resources in here might
 * [3 Tips to Nail the Y Combinator Interview](https://youtu.be/rfTgzA6iKZc)
 * [How To Compete With Amazon and Google](https://youtu.be/tzsmJtKZ2No)
 * [How to build your product strategy stack | Ravi Mehta (Tinder, Facebook, Tripadvisor, Outpace)](https://youtu.be/tncs0m5pmQg)
-* [How Torrey Smith and Charlotte Aschim Went from Being Full-Time Employees to Startup Founders](https://youtu.be/2PAOnySobs8)
 * [How to Get Into Silicon Valley’s $600 Billion Startup School | The Circuit with Emily Chang](https://youtu.be/4VDZRR07Eqw)
 * [Managing Anxiety and Stress as a Startup Founder with Anna Mikeda](https://youtu.be/jNrTwoXcw5E)
 
