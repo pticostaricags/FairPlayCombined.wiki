@@ -95,6 +95,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 ## Business Models
 * [Startup Business Models and Pricing](https://youtu.be/oWZbWzAyHAE)
 * [Designing a Customer-Centric Business Model](https://youtu.be/L1Km-hJt-uI)
+* [The Best (and Worst) Pricing Models For Creatives W/ Tim Williams](https://youtu.be/DeriW0XyR_k)
 
 ## Marketing
 * [Seth Godin - Everything You (probably) DON'T Know about Marketing](https://youtu.be/BPK_qzeH_yk)
