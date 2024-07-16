@@ -6,6 +6,7 @@ If you ware an entrepreneur launching a new company, the resources in here might
 
 ## First-time Founders
 
+* [Advantages Of A First-Time Founder](https://youtu.be/bp_kMA-eTsE)
 * [Expert Tips on How to Go From Idea to Startup](https://youtu.be/F66agDujsNw)
 * [Expert Tips on Building Startup without Technical Co-Founders with Nelly Yusupova](https://youtu.be/72Zqhei0XGQ)
 * [Insights from Entrepreneurs Who Took the Leap with Alexander Leonida & Dan Huru](https://youtu.be/Lna7UtnqFAw)
