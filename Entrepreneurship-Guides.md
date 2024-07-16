@@ -1,4 +1,4 @@
-If you ware an entrepreneur launching a new company, the resources in here might be helpful.
+If you are an entrepreneur launching a new company, the resources in here might be helpful.
 
 ## From Employees To Entrepreneurs
 * [Scott Wayman and Charles Masters Rodriguez on Making the Transition from Employee to Entrepreneur](https://youtu.be/v-lIdVjsp9I)
