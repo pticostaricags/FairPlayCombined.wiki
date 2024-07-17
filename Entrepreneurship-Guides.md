@@ -160,3 +160,4 @@ If you are an entrepreneur launching a new company, the resources in here might 
 * [The Founder Institute](https://fi.co/)
 * [Y Combinator](https://www.ycombinator.com/about)
 * [CoFoundersLab](https://cofounderslab.com/)
+* [Techstars Startup Weekend](https://www.techstars.com/communities/startup-weekend)
