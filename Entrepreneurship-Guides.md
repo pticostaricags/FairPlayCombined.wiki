@@ -2,6 +2,7 @@ If you are an entrepreneur launching a new company, the resources in here might 
 
 ## Know Yourself
 * [How to Find Your Passion and Make it Your Job | Emma Rosen | TEDxYouth@Manchester](https://youtu.be/8Swu8iiuFx4)
+* [Simon Sinek Masterclass: The Key Steps To Finding Your Purpose](https://youtu.be/XZ5NaZ2Ucdo)
 
 ## From Employees To Entrepreneurs
 * [Scott Wayman and Charles Masters Rodriguez on Making the Transition from Employee to Entrepreneur](https://youtu.be/v-lIdVjsp9I)
@@ -15,7 +16,6 @@ If you are an entrepreneur launching a new company, the resources in here might 
 * [Insights from Entrepreneurs Who Took the Leap with Alexander Leonida & Dan Huru](https://youtu.be/Lna7UtnqFAw)
 * [The Biggest Mistakes First-Time Founders Make - Michael Seibel](https://youtu.be/D56QeyyQMLI)
 * [5 Mental Models to Think Like a Strategic Genius](https://youtu.be/S5SBcAuqCSg)
-* [Simon Sinek Masterclass: The Key Steps To Finding Your Purpose](https://youtu.be/XZ5NaZ2Ucdo)
 * [What Makes The Top 10% Of Founders Different? - Michael Seibel](https://youtu.be/ZtfTOuSHGg8)
 * [Should You Start A Startup?](https://youtu.be/BUE-icVYRFU)
 * [Why Startup Founders Should Launch Companies Sooner Than They Think](https://youtu.be/Nsx5RDVKZSk)
