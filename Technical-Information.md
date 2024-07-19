@@ -135,3 +135,5 @@ The Next Generation of Video Sharing Portals. This has the main code for the Web
 The Shared UI projects for "FairPlayTube", this is meant to be used by both the Web App, and the MAUI App, the main objective is to be able to re-utilize the UI.
 
 ### FairPlayTube.VideoIndexing
+
+A Background Service to process the videos queue.
