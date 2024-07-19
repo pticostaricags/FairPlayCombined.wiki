@@ -55,6 +55,9 @@ This has the interfaces defined for the main services.
 This is especially required to be able to have a Shared UI between the main Web App, and the MAUI App.
 
 ### FairPlayCombined.LocalizationGenerator
+
+This has the Background Service in charge of generating the initial Data-Driven Localization Resources.
+
 ### FairPlayCombined.MailDev.Hosting
 ### FairPlayCombined.Migrations
 ### FairPlayCombined.Models
