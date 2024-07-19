@@ -68,14 +68,20 @@ Shared project for the initial / default EF Core Migrations. It was created to s
 
 ### FairPlayCombined.Models
 
-This has all of the models which are used in the Apps.
+This has all of the models which are used in the apps.
 
 ### FairPlayCombined.Services
 
-
+This has all of the services which are used in the apps
 
 ### FairPlayCombined.Services.AI
+
+Experimental project to validate if it would be a good idea to replace the existent AI services with SemanticKernel.
+
 ### FairPlayCombined.Services.Generators
+
+Source Generators for the services project, to automatically created the Boilerplate code.
+
 ### FairPlayCombined.Shared
 ### FairPlayCombined.WebApi
 ### FairPlayCombinedDb
