@@ -15,6 +15,11 @@ https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools
 After the you have created the table go to the project "FairPlayCombined.DataAccess" 
 * Right click on the project "FairPlayCombined.DataAccess"
 * Select "EF Core Power Tools"
+* Select "Reverse Engineer"
+* Follow the wizard to add the new table. Leave the options as they are, only include the new table.
 
+Note: EF Core Power Tools are not yet ready for .NET 9. If the "Reverse Engineer" option does not show up, temporarily change the DataAccess project to use .NET 8 instead of .NET 9. Change back to .NET 9 after the data access classes are generated.
+
+Note: If your table has the auditing columns, you need to manually create a new partial class, in the same folder of your table's generated entity class. The partial class must implement IOriginatorInfo. Make sure the partial class is in the same namespace as your entity.
  
 ## How to Create a New Page
