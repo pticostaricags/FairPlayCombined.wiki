@@ -1,6 +1,7 @@
 * [Home](https://github.com/pticostaricags/FairPlayCombined/wiki)
 * [Who Could Benefit from the "FairPlay" platform?](https://github.com/pticostaricags/FairPlayCombined/wiki/Who-Could-Benefit-from-the-%22FairPlay%22-platform%3F)
 * [Technical Information](https://github.com/pticostaricags/FairPlayCombined/wiki/Technical-Information)
+* [Developers Guides](https://github.com/pticostaricags/FairPlayCombined/wiki/Developers-Guides)
 * [FairPlayCombined Applications](https://github.com/pticostaricags/FairPlayCombined/wiki/FairPlayCombined-Applications)
 * [FairPlayDating](https://github.com/pticostaricags/FairPlayCombined/wiki/FairPlayDating)
 * [FairPlayTube](https://github.com/pticostaricags/FairPlayCombined/wiki/FairPlayTube)
