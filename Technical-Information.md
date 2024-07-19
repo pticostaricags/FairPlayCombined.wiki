@@ -91,10 +91,25 @@ Has the Custom Localization Implementation reusable by the projects using Data-D
 This project is meant to create a set of APIs to be able to be utilized by third party systems.
 
 ### FairPlayCombinedDb
+
+The SQL Server Database project, containing the structure and initialization scripts.
+
 ### FairPlayCombinedSln.AppHost
+
+The main .NET Aspire Host.
+
 ### FairPlayCombinedSln.ServiceDefaults
+
+The .NET Aspire Service Defaults
+
 ### FairPlayDating
+
+The FairPlayDating Web Application
+
 ### FairPlayDating.TestDataGenerator
+
+A Background Service to generated Test Data for the FairPlayDating application.
+
 ### FairPlayShop
 ### FairPlaySocial
 ### FairPlaySocial.ClientServices
