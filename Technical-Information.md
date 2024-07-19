@@ -1,3 +1,6 @@
+## Developers Guides
+https://github.com/pticostaricags/FairPlayCombined/wiki/Developers-Guides
+
 ## Implementation
 The main implementation of this platform consists of a .NET Aspire solution where all of the "FairPlay" projects reside.
 Additionally, there are multiple Solution Filters.
