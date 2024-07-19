@@ -10,7 +10,13 @@ Additionally, there are multiple Solution Filters.
 
 ## Projects
 ### FairPlayAdminPortal
+
+The administration web app for the "FairPlay" platforms. Within the portal you have the ability to configure the services use by the "FairPlay" platforms, as well as edit the data-driven localization resources.
+
 ### FairPlayBudget
+
+An application to keep track of your monthly budget.
+
 ### FairPlayCombined.AspNetCore.Common
 ### FairPlayCombined.AutomatedTests
 ### FairPlayCombined.CitiesImporter
