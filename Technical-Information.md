@@ -33,6 +33,9 @@ A Background Service meant to insert the Countries related data. This data is me
 * City
 
 ### FairPlayCombined.Common
+
+This has all of the types and classes which are used by most if not all of the "FairPlay" projects.
+
 ### FairPlayCombined.DataAccess
 ### FairPlayCombined.DatabaseManager
 ### FairPlayCombined.DataExportService
