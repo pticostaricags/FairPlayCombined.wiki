@@ -23,9 +23,15 @@ A common/shared project holding the reusable .NET Identity Email Senders for all
 
 ### FairPlayCombined.AutomatedTests
 
-This project holds all of the Automated Test in the platform, from Integration Tests up to UI Tests using Playwright and the .NET Aspire Test Host.
+This project holds all of the Automated Test in the platform, from Integration Tests up to UI Tests using Playwright and the .NET Aspire Testing Host.
 
 ### FairPlayCombined.CitiesImporter
+
+A Background Service meant to insert the Countries related data. This data is meant to be used in lookups where you need to select
+* Country
+* Provnce/State
+* City
+
 ### FairPlayCombined.Common
 ### FairPlayCombined.DataAccess
 ### FairPlayCombined.DatabaseManager
