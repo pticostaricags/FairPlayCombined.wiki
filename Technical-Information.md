@@ -3,4 +3,7 @@ The main implementation of this platform consists of a .NET Aspire solution wher
 Additionally, there are multiple Solution Filters.
 ![image](https://github.com/user-attachments/assets/27f9d1f9-78f2-42a9-bbff-2150c5a7ac24)
 
-
+## Solutions and Filters
+* FairPlayCombinedSln.sln: Main solution consisting of all projects.
+* FairPlayCombinedMauiSln.sln: Solution include the MAUI projects.
+* FairPlayCombinedNoMauiFilter.slnf: Solution filter excluding the MAUI projects.
