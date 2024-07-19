@@ -18,6 +18,9 @@ The administration web app for the "FairPlay" platforms. Within the portal you h
 An application to keep track of your monthly budget.
 
 ### FairPlayCombined.AspNetCore.Common
+
+A common/shared project holding the reusable .NET Identity Email Senders for all the Web Apps.
+
 ### FairPlayCombined.AutomatedTests
 ### FairPlayCombined.CitiesImporter
 ### FairPlayCombined.Common
