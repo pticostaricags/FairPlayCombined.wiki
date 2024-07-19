@@ -1,4 +1,5 @@
 * [Home](https://github.com/pticostaricags/FairPlayCombined/wiki)
+* [Who Could Benefit from the "FairPlay" platform?](https://github.com/pticostaricags/FairPlayCombined/wiki/Who-Could-Benefit-from-the-%22FairPlay%22-platform%3F)
 * [FairPlayCombined Applications](https://github.com/pticostaricags/FairPlayCombined/wiki/FairPlayCombined-Applications)
 * [FairPlayDating](https://github.com/pticostaricags/FairPlayCombined/wiki/FairPlayDating)
 * [FairPlayTube](https://github.com/pticostaricags/FairPlayCombined/wiki/FairPlayTube)
