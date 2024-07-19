@@ -67,7 +67,13 @@ An implementation for a .NET Aspire Component to be able to use MailDev, allowin
 Shared project for the initial / default EF Core Migrations. It was created to solve SonarCloud warnings about Duplicated Code.
 
 ### FairPlayCombined.Models
+
+This has all of the models which are used in the Apps.
+
 ### FairPlayCombined.Services
+
+
+
 ### FairPlayCombined.Services.AI
 ### FairPlayCombined.Services.Generators
 ### FairPlayCombined.Shared
