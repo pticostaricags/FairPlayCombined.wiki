@@ -83,7 +83,13 @@ Experimental project to validate if it would be a good idea to replace the exist
 Source Generators for the services project, to automatically created the Boilerplate code.
 
 ### FairPlayCombined.Shared
+
+Has the Custom Localization Implementation reusable by the projects using Data-Driven Localization.
+
 ### FairPlayCombined.WebApi
+
+This project is meant to create a set of APIs to be able to be utilized by third party systems.
+
 ### FairPlayCombinedDb
 ### FairPlayCombinedSln.AppHost
 ### FairPlayCombinedSln.ServiceDefaults
