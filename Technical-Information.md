@@ -37,6 +37,9 @@ A Background Service meant to insert the Countries related data. This data is me
 This has all of the types and classes which are used by most if not all of the "FairPlay" projects.
 
 ### FairPlayCombined.DataAccess
+
+This has all of the Data Access classes generated using EF Core Power Tools.
+
 ### FairPlayCombined.DatabaseManager
 ### FairPlayCombined.DataExportService
 ### FairPlayCombined.Interfaces
