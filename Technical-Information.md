@@ -7,6 +7,12 @@ Additionally, there are multiple Solution Filters.
 * FairPlayCombinedSln.sln: Main solution consisting of all projects.
 * FairPlayCombinedMauiSln.sln: Solution include the MAUI projects.
 * FairPlayCombinedNoMauiFilter.slnf: Solution filter excluding the MAUI projects.
+
+## Projects
+* FairPlayAdminPortal
+* FairPlayBudget
+* FairPlayCombined.AspNetCore.Common
+* FairPlayCombined.AutomatedTests
 * FairPlayCombined.CitiesImporter
 * FairPlayCombined.Common
 * FairPlayCombined.DataAccess
@@ -17,9 +23,4 @@ Additionally, there are multiple Solution Filters.
 * FairPlayCombined.MailDev.Hosting
 * FairPlayCombined.Migrations
 * FairPlayCombined.Models
-
-## Projects
-* FairPlayAdminPortal
-* FairPlayBudget
-* FairPlayCombined.AspNetCore.Common
-* FairPlayCombined.AutomatedTests
+* FairPlayCombined.Services
