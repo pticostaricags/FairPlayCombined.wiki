@@ -30,3 +30,13 @@ Additionally, there are multiple Solution Filters.
 * FairPlayCombined.WebApi
 * FairPlayCombinedDb
 * FairPlayCombinedSln.AppHost
+* FairPlayCombinedSln.ServiceDefaults
+* FairPlayDating
+* FairPlayDating.TestDataGenerator
+* FairPlayShop
+* FairPlaySocial
+* FairPlaySocial.ClientServices
+* FairPlaySocial.TestDataGenerator
+* FairPlayTube
+* FairPlayTube.SharedUI
+* FairPlayTube.VideoIndexing
