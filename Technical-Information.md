@@ -50,6 +50,10 @@ The project is especially important when running the platform using a containeri
 This has the code to process the Data Export Queue and send an email notification to the user when the process finished.
 
 ### FairPlayCombined.Interfaces
+
+This has the interfaces defined for the main services.
+This is especially required to be able to have a Shared UI between the main Web App, and the MAUI App.
+
 ### FairPlayCombined.LocalizationGenerator
 ### FairPlayCombined.MailDev.Hosting
 ### FairPlayCombined.Migrations
