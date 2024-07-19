@@ -22,6 +22,9 @@ An application to keep track of your monthly budget.
 A common/shared project holding the reusable .NET Identity Email Senders for all the Web Apps.
 
 ### FairPlayCombined.AutomatedTests
+
+This project holds all of the Automated Test in the platform, from Integration Tests up to UI Tests using Playwright and the .NET Aspire Test Host.
+
 ### FairPlayCombined.CitiesImporter
 ### FairPlayCombined.Common
 ### FairPlayCombined.DataAccess
