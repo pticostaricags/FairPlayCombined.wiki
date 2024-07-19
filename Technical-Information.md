@@ -46,6 +46,9 @@ This is a Background Service meant to guarantee the database is in a correct sta
 The project is especially important when running the platform using a containerized database.
 
 ### FairPlayCombined.DataExportService
+
+This has the code to process the Data Export Queue and send an email notification to the user when the process finished.
+
 ### FairPlayCombined.Interfaces
 ### FairPlayCombined.LocalizationGenerator
 ### FairPlayCombined.MailDev.Hosting
