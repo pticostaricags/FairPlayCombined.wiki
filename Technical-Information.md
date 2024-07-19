@@ -59,6 +59,9 @@ This is especially required to be able to have a Shared UI between the main Web 
 This has the Background Service in charge of generating the initial Data-Driven Localization Resources.
 
 ### FairPlayCombined.MailDev.Hosting
+
+An implementation for a .NET Aspire Component to be able to use MailDev, allowing you to have a local Mail Server.
+
 ### FairPlayCombined.Migrations
 ### FairPlayCombined.Models
 ### FairPlayCombined.Services
