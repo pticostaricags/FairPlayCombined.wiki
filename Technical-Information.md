@@ -41,6 +41,10 @@ This has all of the types and classes which are used by most if not all of the "
 This has all of the Data Access classes generated using EF Core Power Tools.
 
 ### FairPlayCombined.DatabaseManager
+
+This is a Background Service meant to guarantee the database is in a correct state and all of the required initial data exists.
+The project is especially important when running the platform using a containerized database.
+
 ### FairPlayCombined.DataExportService
 ### FairPlayCombined.Interfaces
 ### FairPlayCombined.LocalizationGenerator
