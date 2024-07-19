@@ -63,6 +63,9 @@ This has the Background Service in charge of generating the initial Data-Driven 
 An implementation for a .NET Aspire Component to be able to use MailDev, allowing you to have a local Mail Server.
 
 ### FairPlayCombined.Migrations
+
+Shared project for the initial / default EF Core Migrations. It was created to solve SonarCloud warnings about Duplicated Code.
+
 ### FairPlayCombined.Models
 ### FairPlayCombined.Services
 ### FairPlayCombined.Services.AI
