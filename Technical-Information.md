@@ -111,9 +111,27 @@ The FairPlayDating Web Application
 A Background Service to generated Test Data for the FairPlayDating application.
 
 ### FairPlayShop
+
+A Web application to create a custom online store.
+
 ### FairPlaySocial
+
+A Social Network Web Application
+
 ### FairPlaySocial.ClientServices
+
+This is meant to have the Kiota Generated proxies to be able to use from the MAUI Apps.
+
 ### FairPlaySocial.TestDataGenerator
+
+A Background Service to generate Test Data for the FairPlaySocial Application
+
 ### FairPlayTube
+
+The Next Generation of Video Sharing Portals. This has the main code for the Web App.
+
 ### FairPlayTube.SharedUI
+
+The Shared UI projects for "FairPlayTube", this is meant to be used by both the Web App, and the MAUI App, the main objective is to be able to re-utilize the UI.
+
 ### FairPlayTube.VideoIndexing
