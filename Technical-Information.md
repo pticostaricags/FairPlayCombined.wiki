@@ -24,3 +24,9 @@ Additionally, there are multiple Solution Filters.
 * FairPlayCombined.Migrations
 * FairPlayCombined.Models
 * FairPlayCombined.Services
+* FairPlayCombined.Services.AI
+* FairPlayCombined.Services.Generators
+* FairPlayCombined.Shared
+* FairPlayCombined.WebApi
+* FairPlayCombinedDb
+* FairPlayCombinedSln.AppHost
