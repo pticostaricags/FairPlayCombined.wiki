@@ -7,6 +7,16 @@ Additionally, there are multiple Solution Filters.
 * FairPlayCombinedSln.sln: Main solution consisting of all projects.
 * FairPlayCombinedMauiSln.sln: Solution include the MAUI projects.
 * FairPlayCombinedNoMauiFilter.slnf: Solution filter excluding the MAUI projects.
+* FairPlayCombined.CitiesImporter
+* FairPlayCombined.Common
+* FairPlayCombined.DataAccess
+* FairPlayCombined.DatabaseManager
+* FairPlayCombined.DataExportService
+* FairPlayCombined.Interfaces
+* FairPlayCombined.LocalizationGenerator
+* FairPlayCombined.MailDev.Hosting
+* FairPlayCombined.Migrations
+* FairPlayCombined.Models
 
 ## Projects
 * FairPlayAdminPortal
