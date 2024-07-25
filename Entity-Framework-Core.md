@@ -1,1 +1,1 @@
-PLACEHOLDER
+* EF Core Interceptors: https://github.com/pticostaricags/FairPlayCombined/wiki/EF-Core-Interceptors
