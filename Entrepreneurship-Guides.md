@@ -19,14 +19,8 @@ If you are an entrepreneur launching a new company, the resources in here might 
 * [Building Product](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Building-Product)
 * [Product Market Fit](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Product-Market-Fit)
 * [Go-To-Market](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Go%E2%80%90To%E2%80%90Market)
+* [Fundraising](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Fundraising)
 
-
-## Fundraising
-* [How Startup Fundraising Works](https://youtu.be/zBUhQPPS9AY)
-* [Should Your Startup Bootstrap or Raise Venture Capital?](https://youtu.be/D81y-kh11oI)
-* [Making Your Startup Attractive to Investors with Danny Matthews](https://youtu.be/APGFE6o_LbY)
-* [What Do Investors Look For in a Startup Founder with Kalsoom Lakhan](https://youtu.be/61R1BCZbrvg)
-* [The Power of Unbiased VC Decision-Making with Kamal Hassan](https://youtu.be/XtT7ZUbiBg8)
 
 ## Others
 * [10 People + AI = Billion Dollar Company?](https://youtu.be/CKvo_kQbakU)
