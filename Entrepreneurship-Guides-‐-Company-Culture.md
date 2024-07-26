@@ -1,0 +1,3 @@
+* [🚀 How to Build a Strong Company Culture in a Startup with Francesca Carlesi, CEO UK Revolut](https://youtu.be/lk2bYUq3-vY)
+* [Why working from home is good for business](https://www.ted.com/talks/matt_mullenweg_why_working_from_home_is_good_for_business?utm_campaign=tedspread&utm_medium=referral&utm_source=tedcomshare)
+* [8 lessons on building a company people enjoy working for](https://www.ted.com/talks/patty_mccord_8_lessons_on_building_a_company_people_enjoy_working_for?utm_campaign=tedspread&utm_medium=referral&utm_source=tedcomshare)
