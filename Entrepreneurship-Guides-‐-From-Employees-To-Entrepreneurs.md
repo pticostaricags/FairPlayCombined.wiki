@@ -1,0 +1,2 @@
+* [Scott Wayman and Charles Masters Rodriguez on Making the Transition from Employee to Entrepreneur](https://youtu.be/v-lIdVjsp9I)
+* [How Torrey Smith and Charlotte Aschim Went from Being Full-Time Employees to Startup Founders](https://youtu.be/2PAOnySobs8)
