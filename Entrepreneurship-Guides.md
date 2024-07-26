@@ -16,15 +16,9 @@ If you are an entrepreneur launching a new company, the resources in here might 
 * [Marketing](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Marketing)
 * [Sales](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Sales)
 * [AI Related](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-AI-Related)
-
 * [Building Product](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Building-Product)
+* [Product Market Fit](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Product-Market-Fit)
 
-
-## Product Market Fit
-* [The Real Product Market Fit by Michael Seibel](https://youtu.be/FBOLk9s9Ci4)
-* [David Rusenko - How To Find Product Market Fit](https://youtu.be/0LNQxT9LvM0)
-* [Myths about product/market fit, and how to find it | David Hsu & Bryan Schreier](https://youtu.be/NDaj6r5GYM8)
-* [Elevating Your Product to Perfect Market Fit with Nadia Al-Banna](https://youtu.be/g18LjAXfu84)
 
 ## Go-To-Market
 * [Go to Market Strategy by Microsoft Product Leader](https://youtu.be/yDLErwgajOQ)
