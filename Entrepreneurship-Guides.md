@@ -4,10 +4,8 @@ If you are an entrepreneur launching a new company, the resources in here might 
 * [Know Yourself](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Know-Yourself)
 * [From Employees To Entrepreneurs](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-From-Employees-To-Entrepreneurs)
 * [First-Time Founders](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-First%E2%80%90Time-Founders)
+* [Evaluating Ideas](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Evaluating-Ideas)
 
-## Evaluating Ideas
-* [How to Get and Evaluate Startup Ideas](https://youtu.be/Th8JoIan4dg)
-* [Does Your Startup Need To Be In San Francisco?](https://youtu.be/ZqGOCF4O6ks)
 
 ## Finding Co-Founders
 * [60 Startup Founders Share How They Met Their Co-Founder](https://youtu.be/IyhLAbqDw0k)
