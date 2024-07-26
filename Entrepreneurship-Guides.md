@@ -18,10 +18,8 @@ If you are an entrepreneur launching a new company, the resources in here might 
 * [AI Related](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-AI-Related)
 * [Building Product](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Building-Product)
 * [Product Market Fit](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Product-Market-Fit)
+* [Go-To-Market](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Go%E2%80%90To%E2%80%90Market)
 
-
-## Go-To-Market
-* [Go to Market Strategy by Microsoft Product Leader](https://youtu.be/yDLErwgajOQ)
 
 ## Fundraising
 * [How Startup Fundraising Works](https://youtu.be/zBUhQPPS9AY)
