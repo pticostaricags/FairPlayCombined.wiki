@@ -1,33 +1,9 @@
 If you are an entrepreneur launching a new company, the resources in here might be helpful.
 
-## [Know Yourself](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Know-Yourself)
-## [From Employees To Entrepreneurs](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-From-Employees-To-Entrepreneurs)
-
-## First-time Founders
-
-* [Don't Make These Hiring Mistakes](https://youtu.be/CUZ6PKJZvXE)
-* [Advantages Of A First-Time Founder](https://youtu.be/bp_kMA-eTsE)
-* [Expert Tips on How to Go From Idea to Startup](https://youtu.be/F66agDujsNw)
-* [Expert Tips on Building Startup without Technical Co-Founders with Nelly Yusupova](https://youtu.be/72Zqhei0XGQ)
-* [Insights from Entrepreneurs Who Took the Leap with Alexander Leonida & Dan Huru](https://youtu.be/Lna7UtnqFAw)
-* [The Biggest Mistakes First-Time Founders Make - Michael Seibel](https://youtu.be/D56QeyyQMLI)
-* [5 Mental Models to Think Like a Strategic Genius](https://youtu.be/S5SBcAuqCSg)
-* [What Makes The Top 10% Of Founders Different? - Michael Seibel](https://youtu.be/ZtfTOuSHGg8)
-* [Should You Start A Startup?](https://youtu.be/BUE-icVYRFU)
-* [Why Startup Founders Should Launch Companies Sooner Than They Think](https://youtu.be/Nsx5RDVKZSk)
-* [Why This Is The Perfect Time To Start A Startup](https://youtu.be/0TNTlMZFTWw)
-* [When Should You Trust Your Gut?](https://youtu.be/2ViqdR5E2wU)
-* [Building Confidence In Yourself and Your Ideas](https://youtu.be/al-15mMAS18)
-* [Do Technical Founders Need Business Co-Founders?](https://youtu.be/43RhhwpiSk0)
-* [Where Do Great Startup Ideas Come From](https://youtu.be/Jcuqq48CNj8)
-* [Successful Founders Are OK With Rejection – Dalton Caldwell and Michael Seibel](https://youtu.be/zB_SkaERWZY)
-* [How To Deal With Setbacks](https://youtu.be/AWa4qZvtMuY)
-* [The Secrets to YC's Essential Startup Advice with Y Combinator with Michael Seibel](https://youtu.be/MdykKrbDBwc)
-* [3 Tips to Nail the Y Combinator Interview](https://youtu.be/rfTgzA6iKZc)
-* [How To Compete With Amazon and Google](https://youtu.be/tzsmJtKZ2No)
-* [How to build your product strategy stack | Ravi Mehta (Tinder, Facebook, Tripadvisor, Outpace)](https://youtu.be/tncs0m5pmQg)
-* [How to Get Into Silicon Valley’s $600 Billion Startup School | The Circuit with Emily Chang](https://youtu.be/4VDZRR07Eqw)
-* [Managing Anxiety and Stress as a Startup Founder with Anna Mikeda](https://youtu.be/jNrTwoXcw5E)
+## Links 
+* [Know Yourself](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Know-Yourself)
+* [From Employees To Entrepreneurs](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-From-Employees-To-Entrepreneurs)
+* [First-Time Founders](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-First%E2%80%90Time-Founders)
 
 ## Evaluating Ideas
 * [How to Get and Evaluate Startup Ideas](https://youtu.be/Th8JoIan4dg)
