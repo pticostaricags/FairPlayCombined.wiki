@@ -11,18 +11,8 @@ If you are an entrepreneur launching a new company, the resources in here might 
 * [Startups Success](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Startups-Success)
 * [Company Culture](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Company-Culture)
 * [Customers Related](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Customers-Related)
+* [Scalability](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Scalability)
 
-
-
-
-
-
-
-## Scalability
-* [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
-* [Do 10 things that don’t scale](https://youtu.be/9YDGuAFndNo)
-* [Things That Don't Scale, The Software Edition – Dalton Caldwell and Michael Seibel](https://youtu.be/TCPjk8Tpb5c)
-* [What Does It REALLY Mean To Do Things That Don't Scale? – Dalton Caldwell and Michael Seibel](https://youtu.be/4RMjQal_c4U)
 
 ## Business Models
 * [Startup Business Models and Pricing](https://youtu.be/oWZbWzAyHAE)
