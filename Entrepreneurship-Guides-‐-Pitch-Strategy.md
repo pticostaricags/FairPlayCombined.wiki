@@ -1,0 +1,1 @@
+* [How To Perfectly Pitch Your Seed Stage Startup With Y Combinator's Michael Seibel](https://youtu.be/lw2X3PxKlAY)
