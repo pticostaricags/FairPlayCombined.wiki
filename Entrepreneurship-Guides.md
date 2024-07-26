@@ -5,10 +5,7 @@ If you are an entrepreneur launching a new company, the resources in here might 
 * [From Employees To Entrepreneurs](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-From-Employees-To-Entrepreneurs)
 * [First-Time Founders](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-First%E2%80%90Time-Founders)
 * [Evaluating Ideas](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Evaluating-Ideas)
-
-
-## Finding Co-Founders
-* [60 Startup Founders Share How They Met Their Co-Founder](https://youtu.be/IyhLAbqDw0k)
+* [Finding Co-Founders](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Finding-Co%E2%80%90Founders)
 
 
 ## Finding Customers
