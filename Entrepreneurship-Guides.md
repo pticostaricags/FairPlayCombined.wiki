@@ -7,6 +7,7 @@ If you are an entrepreneur launching a new company, the resources in here might 
 * [Evaluating Ideas](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Evaluating-Ideas)
 * [Finding Co-Founders](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Finding-Co%E2%80%90Founders)
 * [Finding Customers](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Finding-Customers)
+* [Pitch Strategy](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Pitch-Strategy)
 
 
 ## Customers Related
@@ -16,8 +17,6 @@ If you are an entrepreneur launching a new company, the resources in here might 
 * [Eric Migicovsky - How to Talk to Users](https://youtu.be/MT4Ig2uqjTc)
 * [Defining Your Target Market with Daniel Francavilla](https://youtu.be/-8irFgEZLLk)
 
-## Pitch Strategy
-* [How To Perfectly Pitch Your Seed Stage Startup With Y Combinator's Michael Seibel](https://youtu.be/lw2X3PxKlAY)
 
 ## Startups Success
 * [Tips For Technical Startup Founders](https://youtu.be/rP7bpYsfa6Q)
