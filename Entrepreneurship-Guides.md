@@ -1,11 +1,7 @@
 If you are an entrepreneur launching a new company, the resources in here might be helpful.
 
 ## [Know Yourself](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Know-Yourself)
-
-
-## From Employees To Entrepreneurs
-* [Scott Wayman and Charles Masters Rodriguez on Making the Transition from Employee to Entrepreneur](https://youtu.be/v-lIdVjsp9I)
-* [How Torrey Smith and Charlotte Aschim Went from Being Full-Time Employees to Startup Founders](https://youtu.be/2PAOnySobs8)
+## [From Employees To Entrepreneurs](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-From-Employees-To-Entrepreneurs)
 
 ## First-time Founders
 
