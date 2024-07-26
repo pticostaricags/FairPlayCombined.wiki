@@ -93,6 +93,7 @@ If you are an entrepreneur launching a new company, the resources in here might 
 
 ## Company Culture
 * [🚀 How to Build a Strong Company Culture in a Startup with Francesca Carlesi, CEO UK Revolut](https://youtu.be/lk2bYUq3-vY)
+* [Why working from home is good for business](https://www.ted.com/talks/matt_mullenweg_why_working_from_home_is_good_for_business?utm_campaign=tedspread&utm_medium=referral&utm_source=tedcomshare)
 
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
