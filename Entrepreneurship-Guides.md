@@ -6,12 +6,8 @@ If you are an entrepreneur launching a new company, the resources in here might 
 * [First-Time Founders](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-First%E2%80%90Time-Founders)
 * [Evaluating Ideas](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Evaluating-Ideas)
 * [Finding Co-Founders](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Finding-Co%E2%80%90Founders)
+* [Finding Customers](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Finding-Customers)
 
-
-## Finding Customers
-* [How to identify your ideal customers with Ahmad Fareed Al Saif](https://www.youtube.com/watch?v=omdhlNThLlA)
-* [50 Founders Share How They Got Their First Customers](https://youtu.be/NZp5j5hvn9I)
-* [Reid Hoffman On How To Hack Your First 100 Users](https://youtu.be/w2nrXTy47Gc)
 
 ## Customers Related
 * [Product Discovery and Development Strategies Masterclass with Moshe Mikanovsky](https://youtu.be/2r8AcULW2n8)
