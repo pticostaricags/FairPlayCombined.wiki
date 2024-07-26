@@ -8,7 +8,7 @@ If you are an entrepreneur launching a new company, the resources in here might 
 * [Finding Co-Founders](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Finding-Co%E2%80%90Founders)
 * [Finding Customers](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Finding-Customers)
 * [Pitch Strategy](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Pitch-Strategy)
-
+* [Startups Success](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Startups-Success)
 
 ## Customers Related
 * [Product Discovery and Development Strategies Masterclass with Moshe Mikanovsky](https://youtu.be/2r8AcULW2n8)
@@ -18,39 +18,7 @@ If you are an entrepreneur launching a new company, the resources in here might 
 * [Defining Your Target Market with Daniel Francavilla](https://youtu.be/-8irFgEZLLk)
 
 
-## Startups Success
-* [Tips For Technical Startup Founders](https://youtu.be/rP7bpYsfa6Q)
-* [Why You Shouldn't Copy Your Tech Idols](https://youtu.be/09mXPGVkfVA)
-* [How to Stand Out in the Startup World with Mike Maples Jr.](https://youtu.be/Hod_-2sAbck)
-* [Most Important Lifestyle Habits Of Successful Founders](https://youtu.be/0IShllkCHtY)
-* [Why Founders Shouldn't Think Like Investors](https://youtu.be/SMi3JO-hsyY)
-* [Does Your Startup Website Pass The First Impression Test? | Design Review](https://youtu.be/pqwOL6YfRIo)
-* [The Truth About Building AI Startups Today](https://youtu.be/TwDJhUJL-5o)
-* [Consumer Startup Metrics | Startup School](https://youtu.be/fdD4y4Civp4)
-* [B2B Startup Metrics | Startup School](https://youtu.be/_mKeVGSqQac)
-* [How To Build A Tech Startup With No Technical Skills](https://youtu.be/ZpKu2wvquWg)
-* [Design Tips to Convert More Customers | Design Review](https://youtu.be/tJTxDqjO4vg)
-* [Startup Experts Reveal Their Top Productivity Advice](https://youtu.be/nF_YWdz6S0Y)
-* [How I built a $275 million biotech company from nothing](https://youtu.be/R2fAYn8R318)
-* [Why You Shouldn't Copy Your Tech Idols](https://youtu.be/09mXPGVkfVA)
-* [How Future Billionaires Get Sh*t Done](https://youtu.be/ephzgxgOjR0)
-* [How I got into Y Combinator with a 4 day old idea as a college student [storytime]](https://youtu.be/3QwYdu9Te7w)
-* [Lessons from 1,000+ YC startups: Resilience, tar pit ideas, pivoting, more | Dalton Caldwell (YC)](https://youtu.be/m7LvNTbaqSI)
-* [The Secrets To Setting Smarter Goals](https://youtu.be/rE2XaBGHN2I)
-* [Lessons from a 2-time unicorn builder, 50-time startup advisor and 20-time board member | Uri Levine](https://youtu.be/Cj4ORGGEJcA)
-* [What Basic Game Theory Teaches Us About Startups](https://youtu.be/gUuQsMERjUc)
-* [Getting Into Y Combinator - TWICE!](https://youtu.be/ZA_WqDO47-E)
-* [The Student's Guide To Becoming A Successful Startup Founder](https://youtu.be/O5KCB2p6SB8)
-* [A Decade of Learnings from Y Combinator's CEO Michael Seibel](https://youtu.be/0MGNf1BIuxA)
-* [Why 90% of Startup CEOs Are Failing](https://youtu.be/aOGMymXPgrk)
-* [How I Built A $4B Startup Called Webflow](https://youtu.be/6Bso2GYLoME)
-* [You will be executing immediately in 20 minutes](https://youtu.be/5mGMDdT6YrM)
-* [6 Skills for Successful Startup Founders: Maximize your chances](https://youtu.be/WK_XwjhJl3k)
-* [5 Ways Startups Die: Why Big Company Managers Fail (How to deprogram it)](https://youtu.be/t6i5H4C7Mhk)
-* [The 5 things that kill startups after their seed rounds with Michael Seibel, CEO of Y Combinator](https://youtu.be/Dgmmje5WHWA)
-* [What Makes a Strong Startup CEO (Startup Mini-Series)](https://youtu.be/A3u67X2fo-g)
-* [B2B Sales for Startups Strategies, Tactics & Tradecraft - Session 2 || Harvard Alumni Entrepreneurs](https://youtu.be/A8Pl17h7h2Q)
-* [Lessons Learned from Founding Udemy & Maven with Gagan Biyani](https://youtu.be/ouVOwIRyoOE)
+
 
 ## Company Culture
 * [🚀 How to Build a Strong Company Culture in a Startup with Francesca Carlesi, CEO UK Revolut](https://youtu.be/lk2bYUq3-vY)
