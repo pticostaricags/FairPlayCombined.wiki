@@ -1,0 +1,1 @@
+* [Go to Market Strategy by Microsoft Product Leader](https://youtu.be/yDLErwgajOQ)
