@@ -14,11 +14,7 @@ If you are an entrepreneur launching a new company, the resources in here might 
 * [Scalability](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Scalability)
 * [Business Models](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Business-Models)
 * [Marketing](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Marketing)
-
-
-## Sales
-* [How to Sell by Tyler Bosmeny](https://youtu.be/xZi4kTJG-LE)
-* [30 Years of Sales Knowledge in 28 Minutes](https://youtu.be/amdXa3CfzHw)
+* [Sales](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Sales)
 
 ## AI Related
 * [Guide to AI Safety and Compliance for Startups with Fion Lee-Madan](https://youtu.be/D7ZScNfzU6o)
