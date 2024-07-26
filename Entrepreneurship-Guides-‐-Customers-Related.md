@@ -1,0 +1,5 @@
+* [Product Discovery and Development Strategies Masterclass with Moshe Mikanovsky](https://youtu.be/2r8AcULW2n8)
+* [Secrets You Can Learn From Your Customers](https://youtu.be/IdwYMfM2QMs)
+* [How To Talk To Users](https://youtu.be/z1iF1c8w5Lg)
+* [Eric Migicovsky - How to Talk to Users](https://youtu.be/MT4Ig2uqjTc)
+* [Defining Your Target Market with Daniel Francavilla](https://youtu.be/-8irFgEZLLk)
