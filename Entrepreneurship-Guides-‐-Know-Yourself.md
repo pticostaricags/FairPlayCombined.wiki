@@ -1,0 +1,2 @@
+* [How to Find Your Passion and Make it Your Job | Emma Rosen | TEDxYouth@Manchester](https://youtu.be/8Swu8iiuFx4)
+* [Simon Sinek Masterclass: The Key Steps To Finding Your Purpose](https://youtu.be/XZ5NaZ2Ucdo)
