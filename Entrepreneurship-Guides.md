@@ -9,6 +9,7 @@ If you are an entrepreneur launching a new company, the resources in here might 
 * [Finding Customers](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Finding-Customers)
 * [Pitch Strategy](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Pitch-Strategy)
 * [Startups Success](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Startups-Success)
+* [Company Culture](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Company-Culture)
 
 ## Customers Related
 * [Product Discovery and Development Strategies Masterclass with Moshe Mikanovsky](https://youtu.be/2r8AcULW2n8)
@@ -20,10 +21,8 @@ If you are an entrepreneur launching a new company, the resources in here might 
 
 
 
-## Company Culture
-* [🚀 How to Build a Strong Company Culture in a Startup with Francesca Carlesi, CEO UK Revolut](https://youtu.be/lk2bYUq3-vY)
-* [Why working from home is good for business](https://www.ted.com/talks/matt_mullenweg_why_working_from_home_is_good_for_business?utm_campaign=tedspread&utm_medium=referral&utm_source=tedcomshare)
-* [8 lessons on building a company people enjoy working for](https://www.ted.com/talks/patty_mccord_8_lessons_on_building_a_company_people_enjoy_working_for?utm_campaign=tedspread&utm_medium=referral&utm_source=tedcomshare)
+
+
 
 ## Scalability
 * [Startup Experts Discuss Doing Things That Don't Scale](https://youtu.be/IjPDIjge81o)
