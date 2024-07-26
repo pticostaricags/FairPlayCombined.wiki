@@ -15,9 +15,7 @@ If you are an entrepreneur launching a new company, the resources in here might 
 * [Business Models](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Business-Models)
 * [Marketing](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Marketing)
 * [Sales](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Sales)
-
-## AI Related
-* [Guide to AI Safety and Compliance for Startups with Fion Lee-Madan](https://youtu.be/D7ZScNfzU6o)
+* [AI Related](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-AI-Related)
 
 ## Building Product
 * [Michael Seibel - How to Plan an MVP](https://youtu.be/1hHMwLxN6EM)
