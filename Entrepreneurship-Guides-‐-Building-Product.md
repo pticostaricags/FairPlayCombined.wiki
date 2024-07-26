@@ -1,0 +1,8 @@
+* [Michael Seibel - How to Plan an MVP](https://youtu.be/1hHMwLxN6EM)
+* [How to Build An MVP](https://youtu.be/QRZ_l7cVzzU)
+* [Simple Products That Became Big Companies – Dalton Caldwell and Michael Seibel](https://youtu.be/G7TMqY7gkGY)
+* [Michael Seibel - Building Product](https://youtu.be/C27RVio2rOs)
+* [Building an MVP for non-technical founders](https://youtu.be/uifxCwlUN60)
+* [Value Props: Create a Product People Will Actually Buy](https://youtu.be/q8d9uuO1Cf4)
+* [How to Build a Product that Scales into a Company](https://youtu.be/r-98YRAF1dY)
+* [Building Your Startup with No-Code: Bubble Workshop by Harish Malhi](https://youtu.be/RxGeeM0HL34)
