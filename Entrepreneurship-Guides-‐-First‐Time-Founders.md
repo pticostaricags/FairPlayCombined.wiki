@@ -1,3 +1,4 @@
+* [Crafting Your Digital Presence as a Founder with Daniel Francavilla](https://youtu.be/LEqxKV0xGYI)
 * [Don't Make These Hiring Mistakes](https://youtu.be/CUZ6PKJZvXE)
 * [Advantages Of A First-Time Founder](https://youtu.be/bp_kMA-eTsE)
 * [Expert Tips on How to Go From Idea to Startup](https://youtu.be/F66agDujsNw)
