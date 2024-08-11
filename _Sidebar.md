@@ -10,4 +10,4 @@
 * [How to troubleshoot FairPlayCombined?](https://github.com/pticostaricags/FairPlayCombined/wiki/How-to-troubleshoot-FairPlayCombined-deployed-apps%3F)
 * [Tutorials](https://github.com/pticostaricags/FairPlayCombined/wiki/Tutorials)
 * [Entrepreneurship Guides](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides)
-* [Improve Your Website Search Engine Optimization (SEO)](https://github.com/pticostaricags/FairPlayCombined/wiki/Improve-Your-Website-Search-Engine-Optimization-(SEO))
+* [Improve Your Website SEO](https://github.com/pticostaricags/FairPlayCombined/wiki/Improve-Your-Website-Search-Engine-Optimization-(SEO))
