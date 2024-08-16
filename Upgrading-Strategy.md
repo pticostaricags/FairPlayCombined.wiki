@@ -8,3 +8,6 @@ There will always be an additional branch to start converting to the next versio
 
 # .NET Aspire
 The upgrade of .NET Aspire may be a little different since apparently the team is going to use a different cadence than the .NET main framework, so for .NET Aspire, it may be better to stay to the latest official release. 
+
+# NuGet Packages
+NuGet packages will be upgraded as soon as there is a new release version available.
