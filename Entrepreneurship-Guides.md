@@ -21,6 +21,8 @@ If you are an entrepreneur launching a new company, the resources in here might 
 * [Go-To-Market](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Go%E2%80%90To%E2%80%90Market)
 * [Fundraising](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides-%E2%80%90-Fundraising)
 
+## Negotiation
+* [HARVARD negotiators explain: How to get what you want every time](https://youtu.be/BLBRRNwMZNE)
 
 ## Others
 * [10 People + AI = Billion Dollar Company?](https://youtu.be/CKvo_kQbakU)
