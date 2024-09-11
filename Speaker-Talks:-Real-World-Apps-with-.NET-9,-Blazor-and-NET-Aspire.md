@@ -1,0 +1,21 @@
+# Introduction
+In this session we will showcase some Real-World Apps developed using some of the best technologies out there:
+* .NET 9
+* Blazor
+* .NET Aspire
+
+# Why Real-World Apps?
+A common approach when showcasing technologies is creating small demos showing the specific features, and that is good, however, is not always enough, since demos main focus is usually showcasing technologies and features, they tend to be very distant from what you would usually see in a production environment.
+The "FairPlay" category set of projects, are built under the concept of Real-World Apps, meaning, they are designed as production-ready software solutions, in fact, FairPlayTube is a platform already published in beta.
+
+# How is the "FairPlay" platform using the latest features included in .NET 9?
+
+# How is the "FairPlay" platform leveraging the huge potential of Blazor?
+* All web applications are created with Blazor
+* Re-usable components
+* Re-usable UI with MAUI Applications
+
+# How is the "FairPlay" platform leveraging the huge potential of .NET Aspire?
+* Multiple apps under the same .NET Aspire solution.
+* Instant access to Open-Telemetry.
+* Ability to deploy all solutions under a single Azure Resource Group.
