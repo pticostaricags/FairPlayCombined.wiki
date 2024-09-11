@@ -16,6 +16,8 @@ The "FairPlay" category set of projects, are built under the concept of Real-Wor
 * Re-usable UI with MAUI Applications
 * Add static server-side rendering (SSR) pages to a globally-interactive Blazor Web App
   * Usage of @attribute [ExcludeFromInteractiveRouting]
+* Usage of HybridCache
+  * Wrapped under the "CustomCache" class
 
 # How is the "FairPlay" platform leveraging the huge potential of .NET Aspire?
 * Multiple apps under the same .NET Aspire solution.
