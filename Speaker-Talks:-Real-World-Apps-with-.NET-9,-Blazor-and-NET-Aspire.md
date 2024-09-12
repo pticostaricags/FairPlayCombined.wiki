@@ -22,4 +22,4 @@ The "FairPlay" category set of projects, are built under the concept of Real-Wor
 # How is the "FairPlay" platform leveraging the huge potential of .NET Aspire?
 * Multiple apps under the same .NET Aspire solution.
 * Instant access to Open-Telemetry.
-* Ability to deploy all solutions under a single Azure Resource Group.
+* Ability to deploy all solutions under a single Azure Resource Group or one application per Resource Group.
