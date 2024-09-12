@@ -34,4 +34,4 @@ Nowadays, when creating new platforms is usually very important to create the mo
 * Ability to deploy all solutions under a single Azure Resource Group or one application per Resource Group.
 
 ## Multiple apps under the same .NET Aspire solution
-.NET Aspire is a framework which allows you to easily build production-ready distributed, cloud-ready applications. It facilitates orchestration of applications and the communication among them. In this platform, we are using .NET Aspire as a tool to centralize configuration.
+.NET Aspire is a framework which allows you to easily build production-ready distributed, cloud-ready applications. It facilitates orchestration of applications and the communication among them. In this platform, we are using .NET Aspire as a tool to centralize configuration, as well as to select which projects to start when in development environment, and which projects to deploy together.
