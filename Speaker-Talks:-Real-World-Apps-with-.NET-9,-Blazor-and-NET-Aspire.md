@@ -26,7 +26,7 @@ By leveraging the power of Blazor, in the Web applications of the framework, we 
 Blazor is designed as a component-based framework, this makes it easier to reutilize UI (User Interface) elements and pages, this is especially useful when you want to speed up the development of Multi-Platform Applications by reutilizing the UI for the mobile version using MAUI.
 
 ### Re-usable UI with MAUI Applications
-Nowadays, when creating new platforms is usually very important to create the mobile application, in fact, many times it is also recommended to create the mobile version first, before even starting the web applications. When leveraging the power of Blazor combined with MAUI, you can do both.
+Nowadays, when creating new platforms is usually very important to create the mobile application, in fact, many times it is also recommended to create the mobile version first, before even starting the web applications. When leveraging the power of Blazor combined with MAUI, you can do both. While it is recommended to do the mobile version first, it is also known that the deployment to the stores can take some time due to the approval process of each App Store, the deployment of web applications however, is way faster.
 
 # How is the "FairPlay" platform leveraging the huge potential of .NET Aspire?
 * Multiple apps under the same .NET Aspire solution.
