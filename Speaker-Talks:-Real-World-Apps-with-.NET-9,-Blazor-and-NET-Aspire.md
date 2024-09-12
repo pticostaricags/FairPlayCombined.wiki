@@ -22,6 +22,9 @@ The "FairPlay" category set of projects, are built under the concept of Real-Wor
 ### All web applications are created with Blazor
 By leveraging the power of Blazor, in the Web applications of the framework, we are considerably reducing the need of code duplication, since both the backend and the front-end use .NET, this means we can reuse the same model classes for both of them, instead of what the classes duplication you usually see in traditional SPAs frameworks when they use a different technology for the front-end and backend.
 
+### Re-usable components
+Blazor is designed as a component-based framework, this makes it easier to reutilize UI (User Interface) elements and pages, this is especially useful when you want to speed up the development of Multi-Platform Applications by reutilizing the UI for the mobile version using MAUI.
+
 # How is the "FairPlay" platform leveraging the huge potential of .NET Aspire?
 * Multiple apps under the same .NET Aspire solution.
 * Instant access to Open-Telemetry.
