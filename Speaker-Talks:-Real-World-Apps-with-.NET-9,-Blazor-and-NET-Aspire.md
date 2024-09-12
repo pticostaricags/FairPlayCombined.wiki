@@ -35,3 +35,6 @@ Nowadays, when creating new platforms is usually very important to create the mo
 
 ## Multiple apps under the same .NET Aspire solution
 .NET Aspire is a framework which allows you to easily build production-ready distributed, cloud-ready applications. It facilitates orchestration of applications and the communication among them. In this platform, we are using .NET Aspire as a tool to centralize configuration, as well as to select which projects to start when in development environment, and which projects to deploy together.
+
+## Instant access to Open-Telemetry
+.NET Aspire comes with an integrated out-of-the box Dashboard, which allows you to monitor many details of your running apps, making it way easier to instantly detect the cause of errors as well as performance issues, it even allows you to see details of the queries sent to the database. The best of it is that, when you deploy the .NET Aspire solution, you have access to the same Dashboard for your production apps!
