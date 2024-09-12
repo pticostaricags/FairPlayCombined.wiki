@@ -38,3 +38,6 @@ Nowadays, when creating new platforms is usually very important to create the mo
 
 ## Instant access to Open-Telemetry
 .NET Aspire comes with an integrated out-of-the box Dashboard, which allows you to monitor many details of your running apps, making it way easier to instantly detect the cause of errors as well as performance issues, it even allows you to see details of the queries sent to the database. The best of it is that, when you deploy the .NET Aspire solution, you have access to the same Dashboard for your production apps!
+
+## Ability to deploy all solutions under a single Azure Resource Group or one application per Resource Group
+One of the goals in the FairPlay platform is have the ability to quickly deploy artifacts under the same Azure Resource Group, making it way easier to deploy your application suite into the Azure Market Place. The platform uses configuration-based boolean flags to allows you decide which applications to run and deploy.
