@@ -41,7 +41,13 @@ Nowadays, when creating new platforms is usually very important to create the mo
 
 ## Ability to deploy all solutions under a single Azure Resource Group or one application per Resource Group
 One of the goals in the FairPlay platform is have the ability to quickly deploy artifacts under the same Azure Resource Group, making it way easier to deploy your application suite into the Azure Market Place. The platform uses configuration-based boolean flags to allows you decide which applications to run and deploy.
+
+### Resources page
+This page allows you to see all of the resources which are part of your solution. You can see important information such as their name, status, start time, source (projects location when in development mode), and endpoints.
+
 ### Console Logs page
+This page allows you to see all of the information sent to the logs, .NET Aspire components and integrations already have some out-of-the box information.
+
 ### Structured Logs page
 ### Traces page
 ### Metrics page
