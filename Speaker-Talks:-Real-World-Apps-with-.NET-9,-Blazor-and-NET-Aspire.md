@@ -17,7 +17,7 @@ The "FairPlay" category set of projects, are built under the concept of Real-Wor
 * Add static server-side rendering (SSR) pages to a globally-interactive Blazor Web App
   * Usage of @attribute [ExcludeFromInteractiveRouting]
 * Usage of HybridCache
-  * Wrapped under the "CustomCache" class
+  * Wrapped under the "CustomCache" class. Used mostly for caching of localization data and supported cultures.
 
 ## All web applications are created with Blazor
 By leveraging the power of Blazor, in the Web applications of the framework, we are considerably reducing the need of code duplication, since both the backend and the front-end use .NET, this means we can reuse the same model classes for both of them, instead of what the classes duplication you usually see in traditional SPAs frameworks when they use a different technology for the front-end and backend.
