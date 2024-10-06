@@ -31,6 +31,7 @@ Nowadays, when creating new platforms is usually very important to create the mo
 # How is the "FairPlay" platform leveraging the huge potential of .NET Aspire?
 * Multiple apps under the same .NET Aspire solution.
 * Instant access to Open-Telemetry.
+* Deployment of Custom Integration / Resources. See **AzureVideoIndexerResourceExtensions.cs** file
 * Ability to deploy all solutions under a single Azure Resource Group or one application per Resource Group.
 
 ## Multiple apps under the same .NET Aspire solution
