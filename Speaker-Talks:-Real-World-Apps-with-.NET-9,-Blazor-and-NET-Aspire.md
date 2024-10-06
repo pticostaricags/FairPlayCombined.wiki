@@ -30,6 +30,7 @@ Nowadays, when creating new platforms is usually very important to create the mo
 
 # How is the "FairPlay" platform leveraging the huge potential of .NET Aspire?
 * Multiple apps under the same .NET Aspire solution.
+* Centralized configuration, the **secrets.json** file for the AppHost.
 * Instant access to Open-Telemetry.
 * Deployment of Custom Integration / Resources. See **AzureVideoIndexerResourceExtensions.cs** file
 * Deploy a local email testing solution: **MailDev**
