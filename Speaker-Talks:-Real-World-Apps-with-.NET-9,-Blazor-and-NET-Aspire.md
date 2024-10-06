@@ -32,6 +32,7 @@ Nowadays, when creating new platforms is usually very important to create the mo
 * Multiple apps under the same .NET Aspire solution.
 * Instant access to Open-Telemetry.
 * Deployment of Custom Integration / Resources. See **AzureVideoIndexerResourceExtensions.cs** file
+* Deploy a local email testing solution: **MailDev**
 * Ability to deploy all solutions under a single Azure Resource Group or one application per Resource Group.
 
 ## Multiple apps under the same .NET Aspire solution
