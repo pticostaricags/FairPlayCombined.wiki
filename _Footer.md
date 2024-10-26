@@ -1,0 +1,1 @@
+Fund the project today: [Become a GitHub Sponsor](https://github.com/sponsors/efonsecab)
