@@ -54,3 +54,12 @@ The names of variables and properties must specify what the variable contents ar
 
 ## Methods invocation
 * When invoking a method, used named parameters.
+
+## Testing Standards
+* No usage of mocking nor fakes libraries
+* Services tests classes will map 1 to 1, a test class for a test service
+* Services test methods will be named in the format "Test_{ServiceMethodName}"
+* Each test will create each of the required objects to pass to the service constructor
+* Each test will create all of the required data
+* Each Test class file will clean the test data through the [TestCleanup] methods
+
