@@ -16,4 +16,11 @@ Here you will find a set of potential business ideas you could use the FairPlayC
 
 ---
 
-Both platforms showcase the versatility of FairPlayCombined for addressing specific market needs while offering sustainable, user-friendly solutions.
+### Social Media Platform
+- **Problem**: Existing social media platforms struggle with bots, scammers, and ineffective reporting systems. Often, these platforms allow inappropriate or off-topic content—like irrelevant jokes on business-focused networks—that detracts from the experience and diminishes professionalism.
+- **Solution**: Create a set of purpose-driven social media platforms: one for entertainment and one for business. Each platform will feature a robust vouching system for trust and a reporting system that allows users to provide a custom note or comment explaining why they’re reporting content or a user, going beyond simple predefined options. This enhanced reporting system fosters a safer, more authentic, and focused community experience.
+- **Starting Platform**: Begin with FairPlaySocial, crafted to build trusted spaces for both casual and professional networking.
+
+---
+
+These platforms showcase the versatility of FairPlayCombined for addressing specific market needs while offering sustainable, user-friendly solutions.
