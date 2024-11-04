@@ -1,4 +1,5 @@
 * [Home](https://github.com/pticostaricags/FairPlayCombined/wiki)
+* [Business Ideas](https://github.com/pticostaricags/FairPlayCombined/wiki/Business-Ideas-for-You-To-Try-With-FairPlayCombined)
 * [Who Could Benefit from the "FairPlay" platform?](https://github.com/pticostaricags/FairPlayCombined/wiki/Who-Could-Benefit-from-the-%22FairPlay%22-platform%3F)
 * [Technical Information](https://github.com/pticostaricags/FairPlayCombined/wiki/Technical-Information)
 * [Developers Guides](https://github.com/pticostaricags/FairPlayCombined/wiki/Developers-Guides)
