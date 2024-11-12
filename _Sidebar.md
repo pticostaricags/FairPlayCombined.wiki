@@ -12,3 +12,4 @@
 * [Tutorials](https://github.com/pticostaricags/FairPlayCombined/wiki/Tutorials)
 * [Entrepreneurship Guides](https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides)
 * [Improve Your Website SEO](https://github.com/pticostaricags/FairPlayCombined/wiki/Improve-Your-Website-Search-Engine-Optimization-(SEO))
+* [Upgrading Strategy](https://github.com/pticostaricags/FairPlayCombined/wiki/Upgrading-Strategy)
