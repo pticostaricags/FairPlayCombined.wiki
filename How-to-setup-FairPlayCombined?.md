@@ -35,12 +35,8 @@ For Development scenarios, you can configure the app to just use MailDev.
 
 ## Pre-Requisites
 * Install the latest version of Docker Desktop.
-* Install latest version of Visual Studio Preview, including the .NET Aspire SDK feature from the Individual Components tab.
+* Install latest version of Visual Studio Preview.
 * Install the .NET SDK version that matches the one in the global.json file.
-* Open a Command Prompt in Administrator mode, navigate to the path of the AppHost and run the following commands
-  * dotnet nuget add source --name dotnet9 https://pkgs.dev.azure.com/dnceng/public/_packaging/dotnet9/nuget/v3/index.json
-  * dotnet workload update --source https://pkgs.dev.azure.com/dnceng/public/_packaging/dotnet9/nuget/v3/index.json --skip-sign-check
-  * dotnet workload restore --skip-sign-check
 * Create and configure Desktop Application in Google Cloud Console and download the "OAuth 2.0 Client ID" file. You will need the values later for the configuration secrets prefixed with "GoogleAuth".
 * Install the latest version of SQL Server and create a new database. Publish the database from the "FairPlayCombinedDb" project.
 * Download the "Generated humans" database: https://generated.photos/humans. Extract it a folder of your choice. Copy the images accordingly into a folder with the structure:
