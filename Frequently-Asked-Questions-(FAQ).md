@@ -51,8 +51,9 @@ Use this link to schedule a meeting:
 
 ### **How can I use the product?**  
 There are currently two ways to get started:  
-1. **Deploy the sample applications as they are.**  
-2. **Customize or extend the sample applications for your specific needs.**  
+1. **Hire my services.**
+2. **Deploy the sample applications as they are.**  
+3. **Customize or extend the sample applications for your specific needs.**  
 
 The most advanced sample applications at the moment are:  
 - **FairPlayTube**  
