@@ -1,26 +1,99 @@
-# Is FairPlayCombined free?
-The access to the repository is free for everyone to learn how to use the technologies.
-You must however, follow the rules for the project's license: https://github.com/pticostaricags/FairPlayCombined/blob/main/LICENSE
+---
 
-# Can I copy-paste the code?
-No, while the platform is Open-Source, the initiative is Intellectual Property.
+### **Is FairPlayCombined free?**  
+Yes, access to the repository is free for everyone to learn how to use the included technologies.  
+However, you must comply with the rules outlined in the project's license:  
+[https://github.com/pticostaricags/FairPlayCombined/blob/main/LICENSE](https://github.com/pticostaricags/FairPlayCombined/blob/main/LICENSE)
 
-# Can I use this repository for my propietary project?
-No, the licensing and the initiative goal is to be fair to everyone, this means, that, if you create a project based on this repository, it must be public and shared with the world.
+---
 
-# Is the license always going to be the same?
-It may not, I want to eventually dedicate my full-time to this project, meaning I need to make it my main source of income, this may turn into the need of modifying the license or add more licensing models such as dual licensing.
+### **Can I copy-paste the code?**  
+No. While the platform is Open-Source, the initiative and its contents are considered Intellectual Property.  
+You are encouraged to learn from the code and build upon it, but direct copy-pasting is not aligned with the project’s goals.
 
-# Do you offer support?
-Yes, if you use the product for your business we have support-hours packages, use the following link to schedule a meeting:
+---
 
-https://calendly.com/eduardo-fonseca/business-opportunities-talk
+### **Can I use this repository for my proprietary project?**  
+No. The licensing and the initiative's goal are designed to promote fairness and openness.  
+If you create a project based on this repository, it must be public and shared with the world under the same license terms.
 
-# How I can use the product?
-Currently, there are two ways, deploy the sample applications as they are?
-The currently most advanced applications are
-* FairPlayTube
-* FairPlayDating
+---
 
-# What if the existent sample applications are not enough?
-You can always customize the existent sample applications, additionally you can create a new project under the main solution and reutilize a lot of the already existent framework, like the .NET Aspire Orchestration, the Localization framework, the shared authentication UI and framework, the Source Generators for the Services CRUD code, and anything else that we add to the main project.
+### **What if I make money using FairPlayCombined?**  
+If you're making money from work based on FairPlayCombined, it’s only fair to contribute back to support the project's mission of fairness and openness.  
+
+There are two main ways you can give back:  
+1. **Become a GitHub Sponsor**: Support the project by becoming a monthly sponsor. Your sponsorship allows me to dedicate more time to improving the platform. You can sign up [here](https://github.com/sponsors/efonsecab).  
+2. **Share a Percentage of Your Royalties**: If you're earning royalties from a product based on this work, consider sharing a percentage.  
+
+By contributing, you’re ensuring the project’s sustainability and helping others benefit from it. Let’s work together to keep the project fair for everyone.
+
+---
+
+### **Is the license always going to be the same?**  
+It may change in the future. My goal is to dedicate my full time to this project, which means I may need to adjust the licensing terms or introduce additional licensing models, such as dual licensing, to make this initiative sustainable.
+
+---
+
+### **Do you offer support?**  
+Yes! If you are using the repository for your business, I offer support-hour packages.  
+Use this link to schedule a meeting:  
+[https://calendly.com/eduardo-fonseca/business-opportunities-talk](https://calendly.com/eduardo-fonseca/business-opportunities-talk)
+
+---
+
+### **How can I use the product?**  
+There are currently two ways to get started:  
+1. **Deploy the sample applications as they are.**  
+2. **Customize or extend the sample applications for your specific needs.**  
+
+The most advanced sample applications at the moment are:  
+- **FairPlayTube**  
+- **FairPlayDating**
+
+---
+
+### **What if the existing sample applications are not enough?**  
+If the sample applications do not meet your requirements, you can:  
+1. **Customize the existing sample applications** to fit your needs.  
+2. **Create a new project under the main solution** and reuse many existing frameworks and components, such as:  
+   - The .NET Aspire Orchestration framework  
+   - The Localization framework  
+   - Shared authentication UI and framework  
+   - Source Generators for Services CRUD code  
+   - And any additional components added to the main project over time  
+
+This approach allows you to benefit from the pre-built infrastructure while tailoring it to your use case.
+
+---
+
+### **Does the GNU General Public License (GPL) mean I can do anything with the code?**  
+No. The GPL ensures freedom to share and modify the code, but it comes with specific conditions.  
+For example, if you distribute modified versions, you must also make the source code available under the same license. The license ensures fairness and openness, so proprietary use of the code without sharing is not allowed.
+
+---
+
+### **Can I sell an application built with FairPlayCombined?**  
+Yes, you can sell your application as long as it complies with the GPL.  
+This means the source code must be made available to anyone who receives your application, under the same license terms.
+
+---
+
+### **Can I distribute a modified version of FairPlayCombined?**  
+Yes, you can distribute modified versions, but you must:  
+- Include a notice that the work has been modified.  
+- Provide access to the source code of your modified version under the same GPL license.  
+- Ensure that any recipients are aware of their rights under the GPL.
+
+---
+
+### **What happens if I violate the GPL terms?**  
+If you violate the terms of the GPL, your rights to use, modify, or distribute the code are terminated automatically.  
+However, if you correct the violation promptly, your license rights may be reinstated.
+
+---
+
+### **What if I want a different license for my project?**  
+If you prefer a different licensing model, you cannot use FairPlayCombined as a base unless the new license is compatible with the GNU GPL. You can explore dual licensing options, but this requires explicit permission from the original copyright holder.
+
+---
