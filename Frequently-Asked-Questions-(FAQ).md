@@ -97,3 +97,8 @@ However, if you correct the violation promptly, your license rights may be reins
 If you prefer a different licensing model, you cannot use FairPlayCombined as a base unless the new license is compatible with the GNU GPL. You can explore dual licensing options, but this requires explicit permission from the original copyright holder.
 
 ---
+
+### **How I can contribute?**
+Check the [Contributing](https://github.com/pticostaricags/FairPlayCombined/blob/main/CONTRIBUTING.md) section
+
+---
