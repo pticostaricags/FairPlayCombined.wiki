@@ -106,6 +106,14 @@ If you prefer a different licensing model, you cannot use FairPlayCombined as a 
 
 ---
 
+### **Who Could Benefit from the "FairPlay" platform?**
+Check the wiki here: https://github.com/pticostaricags/FairPlayCombined/wiki/Who-Could-Benefit-from-the-%22FairPlay%22-platform%3F
+
+---
+
+### **How to make money with the "FairPlay" platform?**
+Check the wiki here: https://github.com/pticostaricags/FairPlayCombined/wiki/How-to-make-money-with-the-%22FairPlay%22-platform
+
 ### **How I can contribute?**
 Check the [Contributing](https://github.com/pticostaricags/FairPlayCombined/blob/main/CONTRIBUTING.md) section
 
