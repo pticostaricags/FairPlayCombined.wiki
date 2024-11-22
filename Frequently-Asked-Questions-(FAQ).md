@@ -5,6 +5,9 @@ You must however, follow the rules for the project's license: https://github.com
 # Can I copy-paste the code?
 No, while the platform is Open-Source, the initiative is Intellectual Property.
 
+# Can I use this repository for my propietary project?
+No, the licensing and the initiative goal is to be fair to everyone, this means, that, if you create a project based on this repository, it must be public and shared with the world.
+
 # Is the license always going to be the same?
 It may not, I want to eventually dedicate my full-time to this project, meaning I need to make it my main source of income, this may turn into the need of modifying the license or add more licensing models such as dual licensing.
 
