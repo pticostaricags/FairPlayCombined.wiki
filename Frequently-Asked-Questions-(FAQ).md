@@ -42,6 +42,13 @@ Use this link to schedule a meeting:
 
 ---
 
+### **Do you offer Custom Software Development?**
+Yes, I offer custom software development using the platform as a base.
+Use this link to schedule a meeting:  
+[https://calendly.com/eduardo-fonseca/business-opportunities-talk](https://calendly.com/eduardo-fonseca/business-opportunities-talk)
+
+---
+
 ### **How can I use the product?**  
 There are currently two ways to get started:  
 1. **Deploy the sample applications as they are.**  
