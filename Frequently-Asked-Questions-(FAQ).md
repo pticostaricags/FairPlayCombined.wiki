@@ -5,6 +5,16 @@ Yes, access to the repository is free for everyone to learn how to use the inclu
 However, you must comply with the rules outlined in the project's license:  
 [https://github.com/pticostaricags/FairPlayCombined/blob/main/LICENSE](https://github.com/pticostaricags/FairPlayCombined/blob/main/LICENSE)
 
+--- 
+
+### **I'm want to create my own business, I do not know where to start**
+Check the entrepreneurship resources in the wiki: https://github.com/pticostaricags/FairPlayCombined/wiki/Entrepreneurship-Guides
+
+---
+
+### **I don't yet have a business idea**
+You can see some base ideas in the wiki: https://github.com/pticostaricags/FairPlayCombined/wiki/Business-Ideas-for-You-To-Try-With-FairPlayCombined
+
 ---
 
 ### **Can I copy-paste the code?**  
