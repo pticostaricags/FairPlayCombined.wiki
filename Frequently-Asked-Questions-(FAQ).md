@@ -23,7 +23,7 @@ If you create a project based on this repository, it must be public and shared w
 If you're making money from work based on FairPlayCombined, it’s only fair to contribute back to support the project's mission of fairness and openness.  
 
 There are two main ways you can give back:  
-1. **Become a GitHub Sponsor**: Support the project by becoming a monthly sponsor. Your sponsorship allows me to dedicate more time to improving the platform. You can sign up [here](https://github.com/sponsors/efonsecab).  
+1. **Become a GitHub Sponsor**: Support the project by becoming a monthly sponsor. Your sponsorship allows me to dedicate more time to improving the platform. You can sign up [here](https://www.linkedin.com/smart-links/AQGPNPu5KGUPlw).  
 2. **Share a Percentage of Your Royalties**: If you're earning royalties from a product based on this work, consider sharing a percentage.  
 
 By contributing, you’re ensuring the project’s sustainability and helping others benefit from it. Let’s work together to keep the project fair for everyone.
