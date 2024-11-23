@@ -134,3 +134,17 @@ Check the [Contributing](https://github.com/pticostaricags/FairPlayCombined/blob
 FairPlayCombined surpasses AI Agents that generate complete apps from prompts by delivering structured, customizable, and scalable solutions tailored to real-world needs. Unlike generic AI outputs, FairPlayCombined ensures high-quality, maintainable code using modern .NET technologies like Blazor and Entity Framework, empowering developers to focus on innovation rather than fixing inconsistencies. It fosters long-term adaptability through continuous updates, leveraging over 15 years of expertise, and offers deep customization, from architectural preferences to unique features, that AI-generated apps cannot match. Beyond technical superiority, FairPlayCombined supports job creation and ethical monetization strategies, enabling freelancers, startups, and entrepreneurs to thrive. Its open-source ecosystem, complete with tutorials and resources, promotes collaboration and skill development, creating a sustainable platform for innovation while fostering a community-driven approach to software development.
 
 ---
+
+### **Why doesn’t FairPlayCombined use microservices, clean architecture, or the mediator pattern?**
+
+FairPlayCombined avoids microservices, clean architecture, and the mediator pattern to prioritize simplicity, rapid development, and accessibility for its users. These design decisions help:
+
+1. **Reduce Complexity**: By avoiding over-engineered solutions, developers can focus on creating value without being overwhelmed by unnecessary abstractions or maintenance challenges.
+   
+2. **Enhance Accessibility**: The platform is designed to be easy to learn and use, especially for junior developers, startups, and smaller teams that may not have the resources to handle complex architectures.
+
+3. **Optimize Resource Use**: Simpler architectures lower infrastructure costs and reduce runtime overhead, making the platform efficient for businesses of all sizes.
+
+4. **Facilitate Customization Services**: Strategically, this choice empowers developers to offer bespoke solutions to their customers, applying custom development, architecture, and designs to meet specific client needs. This creates opportunities for additional revenue and builds trust in personalized service delivery.
+
+---
